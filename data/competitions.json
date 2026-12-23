@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:19:40+08:00",
+  "updated_at": "2026-12-23T19:24:57+08:00",
   "competitions": [
     {
       "id": "comp-6faf18c3e979",
@@ -38,7 +38,9 @@
       "first_seen_at": "2026-12-23",
       "last_checked_at": "2026-12-23",
       "notified_new": true,
-      "reminded_days": [],
+      "reminded_days": [
+        7
+      ],
       "status": "open"
     },
     {
@@ -318,7 +320,9 @@
       "first_seen_at": "2026-12-23",
       "last_checked_at": "2026-12-23",
       "notified_new": true,
-      "reminded_days": [],
+      "reminded_days": [
+        1
+      ],
       "status": "open"
     },
     {
@@ -358,7 +362,9 @@
       "first_seen_at": "2026-12-23",
       "last_checked_at": "2026-12-23",
       "notified_new": true,
-      "reminded_days": [],
+      "reminded_days": [
+        1
+      ],
       "status": "open"
     },
     {
@@ -678,7 +684,9 @@
       "first_seen_at": "2026-12-23",
       "last_checked_at": "2026-12-23",
       "notified_new": true,
-      "reminded_days": [],
+      "reminded_days": [
+        7
+      ],
       "status": "open"
     },
     {
@@ -758,7 +766,9 @@
       "first_seen_at": "2026-12-23",
       "last_checked_at": "2026-12-23",
       "notified_new": true,
-      "reminded_days": [],
+      "reminded_days": [
+        7
+      ],
       "status": "open"
     },
     {
@@ -878,7 +888,9 @@
       "first_seen_at": "2026-12-23",
       "last_checked_at": "2026-12-23",
       "notified_new": true,
-      "reminded_days": [],
+      "reminded_days": [
+        1
+      ],
       "status": "open"
     },
     {
@@ -982,6 +994,21 @@
     "https://news.qq.com/rain/a/20261126A0GKZX00": "2026-12-23",
     "https://cj.sina.com.cn/articles/view/1652484947/627eeb53020023p0d": "2026-12-23",
     "https://www.36kr.com/p/3460693196854657": "2026-12-23",
-    "https://www.xkb.com.cn/articleDetail/545896": "2026-12-23"
+    "https://www.xkb.com.cn/articleDetail/545896": "2026-12-23",
+    "https://finance.sina.com.cn/roll/2026-11-16/doc-iniyxiqz1226283.shtml": "2026-12-23",
+    "https://news.sina.cn/sx/2026-01-04/detail-inhfchyt2906225.d.html?vt=4": "2026-12-23",
+    "https://www.cnii.com.cn/gxxww/rmydb/202309/t20230926_508913.html": "2026-12-23",
+    "https://tech.ifeng.com/c/8sa9YFBKZa6": "2026-12-23",
+    "https://tech.ifeng.com/c/8sfYrGMtcoO": "2026-12-23",
+    "https://finance.sina.com.cn/roll/2026-05-27/doc-inhzkfvh9064286.shtml": "2026-12-23",
+    "https://news.qq.com/rain/a/20260429A02T8Y00": "2026-12-23",
+    "https://news.iresearch.cn/tg/2019/09/300533.shtml": "2026-12-23",
+    "https://www.sohu.com/a/1115285185_121106875": "2026-12-23",
+    "https://news.qq.com/rain/a/20261120A09X1H00": "2026-12-23",
+    "https://finance.sina.com.cn/wm/2026-07-21/doc-iniirfsq9028781.shtml": "2026-12-23",
+    "https://www.sohu.com/a/1108451593_115433": "2026-12-23",
+    "https://cj.sina.com.cn/articles/view/7915963911/1d7d40607001017wdm": "2026-12-23",
+    "https://finance.ifeng.com/c/8yZuVadxYZq": "2026-12-23",
+    "https://cj.sina.com.cn/articles/view/1650111241/625ab30902001idsl": "2026-12-23"
   }
 }
