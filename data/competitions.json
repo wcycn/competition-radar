@@ -1,5 +1,987 @@
 {
-  "updated_at": "",
-  "competitions": [],
-  "seen_urls": {}
+  "updated_at": "2026-12-23T19:19:40+08:00",
+  "competitions": [
+    {
+      "id": "comp-6faf18c3e979",
+      "name": "FlagOS开放计算全球挑战赛S2",
+      "organizer": "众智FlagOS社区",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "大模型 / 开源 AI"
+      ],
+      "official_url": "https://flagos.io/Register?utm_source=modelscope",
+      "source_urls": [
+        "https://flagos.io/Register?utm_source=modelscope"
+      ],
+      "sources": [
+        "modelscope"
+      ],
+      "summary": "由众智FlagOS社区主办的一项多赛季、综合性赛事。大赛鼓励开发者基于统一AI系统软件栈FlagOS的能力进行创作实战和创新探索，促进AI开发者能力提升，推动开放计算生态的蓬勃发展。",
+      "prize_pool_cny": 2000000,
+      "top_prize_cny": null,
+      "prize_text": "200w",
+      "extra_perks": [],
+      "registration_deadline": "2026-12-30",
+      "submission_deadline": "2026-12-30",
+      "schedule_summary": "报名：2026-07-18 ~ 2026-12-30",
+      "location": "线上",
+      "participation_mode": "魔搭社区官网报名（个人或团队报名）",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 96.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 40.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 8.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-0590a9ed92bd",
+      "name": "OpenLET 具身智能挑战赛",
+      "organizer": "阿里云天池（合作主办）",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "PROGRAMMING"
+      ],
+      "official_url": "https://tianchi.aliyun.com/competition/entrance/532515/introduction",
+      "source_urls": [
+        "https://tianchi.aliyun.com/competition/entrance/532515/introduction"
+      ],
+      "sources": [
+        "tianchi"
+      ],
+      "summary": "OpenLET 具身智能挑战赛面向高校实验室、企业研发团队与个人开发者，赛事按赛季组织，围绕真实工业任务开放数据、工具与评测支持。参赛队伍可在赛季内持续提交、改进方案，参与月度揭榜与季度评选。首阶段安排冬季仿真赛、春季仿真与真机赛，优秀队伍可争取全球总决赛参赛资格。",
+      "prize_pool_cny": 500000,
+      "top_prize_cny": null,
+      "prize_text": "￥500,000",
+      "extra_perks": [],
+      "registration_deadline": "2027-05-31",
+      "submission_deadline": "2027-05-31",
+      "schedule_summary": "赛季时间：2026-09-23 ~ 2027-05-31",
+      "location": "线上为主（决赛以官网公告为准）",
+      "participation_mode": "阿里天池官网报名，支持个人或组队提交代码/结果",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 91.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 35.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 8.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-d31a0c3c8e29",
+      "name": "第二届国际工程智能大赛-工程智能图模CAD+赛道：工程图纸矢量重建（PNG2SVG）",
+      "organizer": "阿里云天池（合作主办）",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "大模型 / LLM"
+      ],
+      "official_url": "https://tianchi.aliyun.com/competition/entrance/532537/introduction",
+      "source_urls": [
+        "https://tianchi.aliyun.com/competition/entrance/532537/introduction"
+      ],
+      "sources": [
+        "tianchi"
+      ],
+      "summary": "第二届国际工程智能大赛-工程智能图模CAD+赛道：工程图纸矢量重建（PNG2SVG）。面向工程档案整理与改造设计中的图纸复用需求，参赛团队研发工程图纸矢量重建智能体：以工程图纸PNG图像及配套说明为输入，完成图像解析、图元重建、工程语义标注、文字识别与结果校验，输出可编辑、可检索的SVG矢量图纸，任务涵盖建筑施工图与结构施工图。由华建集团牵头发布，依托“基于图模融合的泛工业矢量多模态人工智能中试基地”。",
+      "prize_pool_cny": 100000,
+      "top_prize_cny": null,
+      "prize_text": "￥100,000",
+      "extra_perks": [],
+      "registration_deadline": "2027-03-11",
+      "submission_deadline": "2027-03-11",
+      "schedule_summary": "赛季时间：2026-11-30 ~ 2027-03-11",
+      "location": "线上为主（决赛以官网公告为准）",
+      "participation_mode": "阿里天池官网报名，支持个人或组队提交代码/结果",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 82.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 26.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 8.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-fc6759bcae98",
+      "name": "第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）",
+      "organizer": "阿里云天池（合作主办）",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "大模型 / LLM"
+      ],
+      "official_url": "https://tianchi.aliyun.com/competition/entrance/532538/introduction",
+      "source_urls": [
+        "https://tianchi.aliyun.com/competition/entrance/532538/introduction"
+      ],
+      "sources": [
+        "tianchi"
+      ],
+      "summary": "第二届国际工程智能大赛-工程智能图模CAD+赛道：基于CAD图纸的BIM重建（CAD2BIM）。面向设计施工协同与既有建筑改造中的模型重建需求，团队研发CAD2BIM智能体：以同一单体工程的成套建筑施工图、结构施工图（DXF）及配套任务说明为输入，完成多图纸信息提取、跨图关联、构件识别、三维重建与自检修正，交付符合IFC标准（IFC2X3或IFC4）的建筑信息模型，覆盖梁、板与基础及屋面、柱、墙、门、窗与幕墙、楼梯、栏杆八类构件。由华建",
+      "prize_pool_cny": 100000,
+      "top_prize_cny": null,
+      "prize_text": "￥100,000",
+      "extra_perks": [],
+      "registration_deadline": "2027-03-11",
+      "submission_deadline": "2027-03-11",
+      "schedule_summary": "赛季时间：2026-11-30 ~ 2027-03-11",
+      "location": "线上为主（决赛以官网公告为准）",
+      "participation_mode": "阿里天池官网报名，支持个人或组队提交代码/结果",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 82.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 26.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 8.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-e109cf12cfd2",
+      "name": "面向生物医学全文的特定患者表型概念识别任务-赛后评测",
+      "organizer": "阿里云天池（合作主办）",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "大模型 / LLM"
+      ],
+      "official_url": "https://tianchi.aliyun.com/competition/entrance/532512/introduction",
+      "source_urls": [
+        "https://tianchi.aliyun.com/competition/entrance/532512/introduction"
+      ],
+      "sources": [
+        "tianchi"
+      ],
+      "summary": "第十二届中国健康信息处理大会（CHIP 2026）评测-赛后评测",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "未注明",
+      "extra_perks": [],
+      "registration_deadline": "2027-09-30",
+      "submission_deadline": "2027-09-30",
+      "schedule_summary": "赛季时间：2026-08-20 ~ 2027-09-30",
+      "location": "线上为主（决赛以官网公告为准）",
+      "participation_mode": "阿里天池官网报名，支持个人或组队提交代码/结果",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 71.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 15.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 8.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-96f250354656",
+      "name": "昇腾CANN社区任务【7月】",
+      "organizer": "昇腾社区 / CANN",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "大模型 / 开源 AI"
+      ],
+      "official_url": "https://www.hiascend.com/developer/activities/details/11014a50a8794171a4a08688fd398774#tab0",
+      "source_urls": [
+        "https://www.hiascend.com/developer/activities/details/11014a50a8794171a4a08688fd398774#tab0"
+      ],
+      "sources": [
+        "modelscope"
+      ],
+      "summary": "昇腾CANN训练营社区基于真实产业案例设计，完成任务即有机会获得华为三折叠手机、万元笔记本电脑，荣登社区荣誉榜单，任务每月更新，月底截止，多重任务值任务适合各阶段实操开发者。",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "未注明",
+      "extra_perks": [],
+      "registration_deadline": "2026-12-31",
+      "submission_deadline": "2026-12-31",
+      "schedule_summary": "报名：2026-05-20 ~ 2026-12-31",
+      "location": "线上",
+      "participation_mode": "魔搭社区官网报名（个人或团队报名）",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 71.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 15.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 8.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-df2763c5d19c",
+      "name": "千言数据集：对话共指消解评测",
+      "organizer": "百度飞桨 AI Studio",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "对话共指消解"
+      ],
+      "official_url": "https://aistudio.baidu.com/competition/detail/550/0/introduction",
+      "source_urls": [
+        "https://aistudio.baidu.com/competition/detail/550/0/introduction"
+      ],
+      "sources": [
+        "aistudio"
+      ],
+      "summary": "本评测重要关注任务型对话系统中的对话共指消解，即预测对话中所有提及同一槽值的指代。",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "未注明",
+      "extra_perks": [],
+      "registration_deadline": "2026-12-31",
+      "submission_deadline": "2026-12-31",
+      "schedule_summary": "赛程：2022-10-13 ~ 2026-12-31",
+      "location": "线上（以官网公告为准）",
+      "participation_mode": "百度飞桨 AI Studio 官网报名（最多 5 人组队）",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 71.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 15.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 8.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-96dbbd2283db",
+      "name": "企业 AI 开发者日",
+      "organizer": "赞奇科技",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "大模型 / 开源 AI"
+      ],
+      "official_url": "https://my.feishu.cn/share/base/form/shrcn9HT6A0PegjVkvVp0Og6mQA",
+      "source_urls": [
+        "https://my.feishu.cn/share/base/form/shrcn9HT6A0PegjVkvVp0Og6mQA"
+      ],
+      "sources": [
+        "modelscope"
+      ],
+      "summary": "把AI工作流从PPT里搬出来！赞奇科技在企业AI开放日邀你来现场“逛吃”，更有机会获得显卡大奖！",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "未注明",
+      "extra_perks": [],
+      "registration_deadline": "2026-12-23",
+      "submission_deadline": "2026-12-23",
+      "schedule_summary": "报名：2026-12-14 ~ 2026-12-23",
+      "location": "上海",
+      "participation_mode": "魔搭社区官网报名（个人或团队报名）",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 71.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 15.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 8.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-ce7c146e781d",
+      "name": "HappyWan 「万千好戏点映礼」影评人招募！",
+      "organizer": "HappyWan",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "大模型 / 开源 AI"
+      ],
+      "official_url": "https://fm.alibaba-inc.com/nu/agora?s=AD&activityId=138056",
+      "source_urls": [
+        "https://fm.alibaba-inc.com/nu/agora?s=AD&activityId=138056"
+      ],
+      "sources": [
+        "modelscope"
+      ],
+      "summary": "HappyWan 「万千好戏点映礼」影评人招募！",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "未注明",
+      "extra_perks": [],
+      "registration_deadline": "2026-12-23",
+      "submission_deadline": "2026-12-23",
+      "schedule_summary": "报名：2026-12-17 ~ 2026-12-23",
+      "location": "杭州",
+      "participation_mode": "魔搭社区官网报名（个人或团队报名）",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 71.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 15.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 8.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-ef2258edbd8c",
+      "name": "Build on SGLang 线上黑客松",
+      "organizer": "SGLang / Datawhale / AMD / 魔搭",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "大模型 / 开源 AI"
+      ],
+      "official_url": "https://modelscope.cn/competitions/451",
+      "source_urls": [
+        "https://modelscope.cn/competitions/451"
+      ],
+      "sources": [
+        "modelscope"
+      ],
+      "summary": "Build on SGLang 线上黑客松",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "现金+显卡+AMD开发者云积分+魔搭魔粒",
+      "extra_perks": [],
+      "registration_deadline": "2027-01-04",
+      "submission_deadline": "2027-01-04",
+      "schedule_summary": "报名：2026-12-05 ~ 2027-01-04",
+      "location": "线上",
+      "participation_mode": "魔搭社区官网报名（最多 5 人组队）",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 71.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 15.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 8.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-f248f8f74ddb",
+      "name": "2026 年度 EAI-100 正式开放申报！",
+      "organizer": "EAI-100",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "大模型 / 开源 AI"
+      ],
+      "official_url": "https://modelscope.cn/active/EAI-100",
+      "source_urls": [
+        "https://modelscope.cn/active/EAI-100"
+      ],
+      "sources": [
+        "modelscope"
+      ],
+      "summary": "本届评选面向具身智能领域的研究者、开发者和产业团队，寻找这一年开辟研究新方向、推动技术共享、让机器人在真实场景中发挥作用的人与成果。七大榜单将遴选 40 位年度人物与 60 项年度成果。年度人物包括先锋人物和学术新锐，年度成果涵盖开源、算法、硬件、基础设施与落地典范。",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "未注明",
+      "extra_perks": [],
+      "registration_deadline": "2027-02-20",
+      "submission_deadline": "2027-02-20",
+      "schedule_summary": "报名：2026-12-21 ~ 2027-02-20",
+      "location": "线下活动/决赛（以官网为准）",
+      "participation_mode": "魔搭社区官网报名（个人或团队报名）",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 71.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 15.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 8.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-cba965199388",
+      "name": "知乎知学堂大模型挑战赛：大模型复杂表格识别与内容理解",
+      "organizer": "阿里云天池（合作主办）",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "大模型 / LLM"
+      ],
+      "official_url": "https://tianchi.aliyun.com/competition/entrance/532510/introduction",
+      "source_urls": [
+        "https://tianchi.aliyun.com/competition/entrance/532510/introduction"
+      ],
+      "sources": [
+        "tianchi"
+      ],
+      "summary": "本赛题面向图片和 PDF 文件中的复杂表格识别与内容理解。参赛者需要读取 题目清单，识别目标文档中的表格结构和表格内容，并完成结构恢复、内容提取 或简单推理计算，最终提交可自动评分的 Excel 结果文件。",
+      "prize_pool_cny": 20000,
+      "top_prize_cny": null,
+      "prize_text": "￥20,000",
+      "extra_perks": [],
+      "registration_deadline": "2026-12-31",
+      "submission_deadline": "2026-12-31",
+      "schedule_summary": "赛季时间：2026-08-07 ~ 2026-12-31",
+      "location": "线上为主（决赛以官网公告为准）",
+      "participation_mode": "阿里天池官网报名，支持个人或组队提交代码/结果",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 70.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 14.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 8.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-9661f771ce76",
+      "name": "QwenPaw 开发大赛｜快速报名不组队，一人最多投 6 件",
+      "organizer": "魔搭社区 / QwenPaw / AgentScope Platform",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "应用开发赛"
+      ],
+      "official_url": "https://platform.agentscope.io/qwenpaw-contest",
+      "source_urls": [
+        "https://platform.agentscope.io/qwenpaw-contest"
+      ],
+      "sources": [
+        "modelscope"
+      ],
+      "summary": "今天，由 ModelScope × QwenPaw × AgentScope Platform 联合发起的 QwenPaw 开发大赛，正式启动。",
+      "prize_pool_cny": 20000,
+      "top_prize_cny": null,
+      "prize_text": "¥20,000 Token奖池",
+      "extra_perks": [],
+      "registration_deadline": "2027-01-12",
+      "submission_deadline": "2027-01-12",
+      "schedule_summary": "报名：2026-12-12 ~ 2027-01-12",
+      "location": "线上",
+      "participation_mode": "魔搭社区官网报名（个人或团队报名）",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 70.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 14.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 8.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-bce10f0b0a0a",
+      "name": "VentureD黑客松2027上海站正式开启招募！",
+      "organizer": "VentureD",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "应用开发赛"
+      ],
+      "official_url": "https://wj.qq.com/s2/29041844/f4pa/?wj_lang=zhs",
+      "source_urls": [
+        "https://wj.qq.com/s2/29041844/f4pa/?wj_lang=zhs"
+      ],
+      "sources": [
+        "modelscope"
+      ],
+      "summary": "VentureD黑客松2027上海站正式开启招募！",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "直通港科大百万奖金创业大赛上海赛区复赛环节",
+      "extra_perks": [],
+      "registration_deadline": "2027-01-15",
+      "submission_deadline": "2027-01-15",
+      "schedule_summary": "报名：2026-12-21 ~ 2027-01-15",
+      "location": "线上",
+      "participation_mode": "魔搭社区官网报名（个人或团队报名）",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 67.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 15.0,
+        "student_and_perks": 12.0,
+        "focus_domain": 0.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-259a22f80bce",
+      "name": "魔搭 AI 公开赛2027",
+      "organizer": "魔搭社区",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "大模型 / 开源 AI"
+      ],
+      "official_url": "https://modelscope.cn/competitions/455",
+      "source_urls": [
+        "https://modelscope.cn/competitions/455"
+      ],
+      "sources": [
+        "modelscope"
+      ],
+      "summary": "魔搭 AI 公开赛 2027 联合 DCAI@PKU、Google LiteRT、HKUDS、LlamaFactory、OpenBMB、SGLang、Simplex AI、vLLM、他山科学智能社区等一线开源社区与实验室，把他们正在推进的真实课题直接带到赛场。三个月时间，你将与核心 Maintainer 和课题负责人并肩，在真实负载与严格复现标准下，交出一份能真正跑在开源世界里的独立作品。 参赛要求：1–3 人组队。如需组队，请点击【组",
+      "prize_pool_cny": 1,
+      "top_prize_cny": null,
+      "prize_text": "现金+实物奖品+真格合伙人 1v1+实习/校招机会+联合证书",
+      "extra_perks": [],
+      "registration_deadline": "2027-01-10",
+      "submission_deadline": "2027-01-10",
+      "schedule_summary": "报名：2026-12-10 ~ 2027-01-10",
+      "location": "线上",
+      "participation_mode": "魔搭社区官网报名（最多 3 人组队）",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 66.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 6.0,
+        "student_and_perks": 12.0,
+        "focus_domain": 8.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-891012c57ebe",
+      "name": "资金流入流出预测-挑战Baseline",
+      "organizer": "阿里云天池（合作主办）",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "GETSTART"
+      ],
+      "official_url": "https://tianchi.aliyun.com/competition/entrance/231573/introduction",
+      "source_urls": [
+        "https://tianchi.aliyun.com/competition/entrance/231573/introduction"
+      ],
+      "sources": [
+        "tianchi"
+      ],
+      "summary": "蚂蚁金服拥有上亿会员并且业务场景中每天都涉及大量的资金流入和流出，面对如此庞大的用户群，资金管理压力会非常大。在既保证资金流动性风险最小，又满足日常业务运转的情况下，精准地预测资金的流入流出情况变得尤为重要。",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "未注明",
+      "extra_perks": [],
+      "registration_deadline": "2027-05-06",
+      "submission_deadline": "2027-05-06",
+      "schedule_summary": "赛季时间：2016-05-10 ~ 2027-05-06",
+      "location": "线上为主（决赛以官网公告为准）",
+      "participation_mode": "阿里天池官网报名，支持个人或组队提交代码/结果",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 63.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 15.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 0.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-4f581a699745",
+      "name": "组队【测试专用】",
+      "organizer": "魔搭社区",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "应用开发赛"
+      ],
+      "official_url": "https://modelscope.cn/competitions/418",
+      "source_urls": [
+        "https://modelscope.cn/competitions/418"
+      ],
+      "sources": [
+        "modelscope"
+      ],
+      "summary": "方便大家组队 比赛官网：https://modelscope.cn/active/AIstudio",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "0",
+      "extra_perks": [],
+      "registration_deadline": "2026-12-30",
+      "submission_deadline": "2026-12-30",
+      "schedule_summary": "报名：2026-11-05 ~ 2026-12-30",
+      "location": "线上",
+      "participation_mode": "魔搭社区官网报名（最多 10 人组队）",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 63.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 15.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 0.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-eca01535ed2b",
+      "name": "2027 ROS冬季学校（湖南大学站）招生公告：1月17日至20日，诚邀您共赴长沙",
+      "organizer": "智谷未来",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "应用开发赛"
+      ],
+      "official_url": "https://modelscope.cn/competitions/468",
+      "source_urls": [
+        "https://modelscope.cn/competitions/468"
+      ],
+      "sources": [
+        "modelscope"
+      ],
+      "summary": "2027 ROS冬季学校（湖南大学站）招生公告：1月17日至20日，诚邀您共赴长沙",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "未注明",
+      "extra_perks": [],
+      "registration_deadline": "2026-12-31",
+      "submission_deadline": "2026-12-31",
+      "schedule_summary": "报名：2026-12-22 ~ 2026-12-31",
+      "location": "线上",
+      "participation_mode": "魔搭社区官网报名（个人或团队报名）",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 63.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 15.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 0.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-399f8138df90",
+      "name": "2026 高德空间智能开发者大赛正式开启！",
+      "organizer": "高德开放平台",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "应用开发赛"
+      ],
+      "official_url": "https://lbsai.amap.com/contests/tantuzhe",
+      "source_urls": [
+        "https://lbsai.amap.com/contests/tantuzhe"
+      ],
+      "sources": [
+        "modelscope"
+      ],
+      "summary": "今年高德空间智能开发者大赛迎来全新挑战，以「探图者计划」为赛事主题，开启面向高德千舆空间智能开放平台的特别挑战赛季，邀请开发者用 AI探索真实世界，将空间智能融入更多创新应用。",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "0",
+      "extra_perks": [],
+      "registration_deadline": "2026-12-27",
+      "submission_deadline": "2026-12-27",
+      "schedule_summary": "报名：2026-11-22 ~ 2026-12-27",
+      "location": "线上",
+      "participation_mode": "魔搭社区官网报名（个人或团队报名）",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 63.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 15.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 0.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-0a203e8867da",
+      "name": "【打榜赛】CCL25-Eval 任务2：第三届汉语框架语义解析评测",
+      "organizer": "阿里云天池（合作主办）",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "大模型 / LLM"
+      ],
+      "official_url": "https://tianchi.aliyun.com/competition/entrance/532338/introduction",
+      "source_urls": [
+        "https://tianchi.aliyun.com/competition/entrance/532338/introduction"
+      ],
+      "sources": [
+        "tianchi"
+      ],
+      "summary": "框架语义解析（Frame Semantic Parsing，FSP）是一项基于框架语义学的细粒度语义分析任务，其目标是从句子中提取框架语义结构，实现对句子中事件或情境的深层理解。框架语义解析对阅读理解、文本摘要、关系抽取等下游任务具有重要意义。",
+      "prize_pool_cny": 5000,
+      "top_prize_cny": null,
+      "prize_text": "￥5,000",
+      "extra_perks": [],
+      "registration_deadline": "2027-05-25",
+      "submission_deadline": "2027-05-25",
+      "schedule_summary": "赛季时间：2025-03-20 ~ 2027-05-25",
+      "location": "线上为主（决赛以官网公告为准）",
+      "participation_mode": "阿里天池官网报名，支持个人或组队提交代码/结果",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 62.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 6.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 8.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-a2c64db32cdf",
+      "name": "云深处科技 山猫S10开源系统 open question悬赏！单个问题1-2万",
+      "organizer": "云深处科技",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "大模型 / 开源 AI"
+      ],
+      "official_url": "https://developer.deeprobotics.cn/community/",
+      "source_urls": [
+        "https://developer.deeprobotics.cn/community/"
+      ],
+      "sources": [
+        "modelscope"
+      ],
+      "summary": "云深处科技（DEEP Robotics）围绕山猫 S10 开源系统，正式启动社区开源悬赏计划，涵盖运动控制、软件与建图等方向，邀请全球开发者参与优化。本次率先上线首批三项悬赏，总奖金 45,000 元，聚焦真实场景中待解决的问题；后续还将围绕更多工程课题持续发布新任务。成果采纳后，相关代码将全部开源，回馈机器人开发者生态。",
+      "prize_pool_cny": 45,
+      "top_prize_cny": null,
+      "prize_text": "总奖金 45",
+      "extra_perks": [],
+      "registration_deadline": "2027-12-30",
+      "submission_deadline": "2027-12-30",
+      "schedule_summary": "报名：2026-12-04 ~ 2027-12-30",
+      "location": "线下活动/决赛（以官网为准）",
+      "participation_mode": "魔搭社区官网报名（个人或团队报名）",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 62.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 6.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 8.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-ad24a076533a",
+      "name": "AIGC 赏金猎人计划 · 第二期",
+      "organizer": "新影力人工智能公共数据平台",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "图片生成/视频生成赛"
+      ],
+      "official_url": "https://www.novaframe-ai.com/events/NOVA-2026-BOUNTY-02",
+      "source_urls": [
+        "https://www.novaframe-ai.com/events/NOVA-2026-BOUNTY-02"
+      ],
+      "sources": [
+        "modelscope"
+      ],
+      "summary": "用故事展示能力，带着作品谈合作。叙事自由创作 × 叙事广告双赛道，6 个获奖名额，双赛道现金奖金共 4,000 元，并提供 AIX 会员、征片咨询、发展咨询、联名周边及首页曝光权益。60 秒至 5 分钟横屏短片，至少 1080P。",
+      "prize_pool_cny": 4000,
+      "top_prize_cny": null,
+      "prize_text": "4,000 元奖金池",
+      "extra_perks": [],
+      "registration_deadline": "2026-12-24",
+      "submission_deadline": "2026-12-24",
+      "schedule_summary": "报名：2026-12-03 ~ 2026-12-24",
+      "location": "线上",
+      "participation_mode": "魔搭社区官网报名（个人或团队报名）",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 54.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 6.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 0.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-939071925e22",
+      "name": "虚假职位招聘预测",
+      "organizer": "DataFountain",
+      "organizer_tier": "other",
+      "domains": [
+        "自然语言处理",
+        "文本预处理",
+        "文本分类",
+        "入门赛"
+      ],
+      "official_url": "https://www.datafountain.cn/competitions/448",
+      "source_urls": [
+        "https://www.datafountain.cn/competitions/448"
+      ],
+      "sources": [
+        "datafountain"
+      ],
+      "summary": "DF平台推出的训练赛，为用户长期免费开放不设奖金不限制作品提交次数，实时了解自己技术水平提升自己。",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "未注明",
+      "extra_perks": [],
+      "registration_deadline": "2030-04-18",
+      "submission_deadline": "2030-04-18",
+      "schedule_summary": "赛程：2020-04-17 ~ 2030-04-18",
+      "location": "线上初赛（决赛以官网公告为准）",
+      "participation_mode": "DataFountain 官网报名（最多 5 人组队），在线提交模型或预测结果",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 24.0,
+      "score_breakdown": {
+        "organizer": 12.0,
+        "prize": 4.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 0.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-2a286c573e98",
+      "name": "用户逾期行为预测",
+      "organizer": "DataFountain",
+      "organizer_tier": "other",
+      "domains": [
+        "数据挖掘",
+        "异常检测",
+        "入门赛"
+      ],
+      "official_url": "https://www.datafountain.cn/competitions/449",
+      "source_urls": [
+        "https://www.datafountain.cn/competitions/449"
+      ],
+      "sources": [
+        "datafountain"
+      ],
+      "summary": "DF平台推出的训练赛，为用户长期免费开放不设奖金不限制作品提交次数，实时了解自己技术水平提升自己。",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "未注明",
+      "extra_perks": [],
+      "registration_deadline": "2030-04-18",
+      "submission_deadline": "2030-04-18",
+      "schedule_summary": "赛程：2020-04-17 ~ 2030-04-18",
+      "location": "线上初赛（决赛以官网公告为准）",
+      "participation_mode": "DataFountain 官网报名（最多 5 人组队），在线提交模型或预测结果",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 24.0,
+      "score_breakdown": {
+        "organizer": 12.0,
+        "prize": 4.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 0.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    }
+  ],
+  "seen_urls": {
+    "https://news.mydrivers.com/1/1173/1173207.htm": "2026-12-23",
+    "https://www.sohu.com/a/1112288141_106013": "2026-12-23",
+    "https://news.qq.com/rain/a/20261215A00JKR00": "2026-12-23",
+    "https://www.sohu.com/a/1114968347_122420666": "2026-12-23",
+    "https://www.163.com/tech/article/LD4SKUK700099BK0.html": "2026-12-23",
+    "https://news.qq.com/rain/a/20261215A00KTH00": "2026-12-23",
+    "https://news.mydrivers.com/1/1171/1171805.htm": "2026-12-23",
+    "https://software.it168.com/a2026/1215/6964/000006964282.shtml": "2026-12-23",
+    "https://www.sohu.com/a/1115794831_122014422": "2026-12-23",
+    "https://www.msn.cn/zh-cn/%E6%8A%80%E6%9C%AF/%E6%8A%80%E6%9C%AF%E5%85%AC%E5%8F%B8/%E6%9C%80%E9%AB%9810%E4%B8%87%E5%A5%96%E9%87%91-60%E5%AE%B6%E4%BC%81%E4%B8%9A%E5%9C%A8%E5%A4%A9%E6%B2%B3%E8%A7%92%E9%80%90%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%A4%A7%E8%B5%9B%E5%86%A0%E5%86%9B/ar-AA2jQeAl": "2026-12-23",
+    "https://www.sohu.com/a/1118696221_120593060": "2026-12-23",
+    "https://news.qq.com/rain/a/20261126A0GKZX00": "2026-12-23",
+    "https://cj.sina.com.cn/articles/view/1652484947/627eeb53020023p0d": "2026-12-23",
+    "https://www.36kr.com/p/3460693196854657": "2026-12-23",
+    "https://www.xkb.com.cn/articleDetail/545896": "2026-12-23"
+  }
 }
