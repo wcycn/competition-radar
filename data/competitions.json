@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:24:57+08:00",
+  "updated_at": "2026-12-23T19:28:59+08:00",
   "competitions": [
     {
       "id": "comp-6faf18c3e979",
@@ -894,6 +894,53 @@
       "status": "open"
     },
     {
+      "id": "comp-d3781f0b176a",
+      "name": "2026年临沂市首届人工智能创新大赛",
+      "organizer": "临沂市大数据局、临沂市发改委、临沂市科技局、临沂市工信局、临沂市商务局",
+      "organizer_tier": "other",
+      "domains": [
+        "人工智能",
+        "智能制造",
+        "商贸物流",
+        "现代农业"
+      ],
+      "official_url": "https://www.sohu.com/a/1116687162_121106991",
+      "source_urls": [
+        "https://www.sohu.com/a/1116687162_121106991"
+      ],
+      "sources": [
+        "wechat_search:bing_rss"
+      ],
+      "summary": "临沂市首届人工智能创新大赛，设创新、产业、政务三大赛道，面向企事业单位、高校、团队及个人开放报名。",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "未注明",
+      "extra_perks": [
+        "投融资对接",
+        "孵化、场地、算力等资源支持",
+        "就业实习、创业孵化及人才资源对接"
+      ],
+      "registration_deadline": "2027-01-17",
+      "submission_deadline": "2027-01-17",
+      "schedule_summary": "2026-12-17至2027-01-17项目征集及报名；2027-01-18至19初赛评审；2027-01-20至24决赛入围公示；2027-01-25至26入围项目复核；2027-01-27现场决赛。",
+      "location": "初赛线上评审，决赛现场（临沂）",
+      "participation_mode": "团队代表不超过5人，每个团队限报1个项目，通过“临沂市人工智能协会”微信公众号报名系统提交项目材料，全程免费。",
+      "eligibility": "面向企事业单位、高校、科研院所、创新团队及个人开放，鼓励产学研用多方联合参赛。",
+      "student_friendly": true,
+      "priority_score": 28.0,
+      "score_breakdown": {
+        "organizer": 12.0,
+        "prize": 4.0,
+        "student_and_perks": 12.0,
+        "focus_domain": 0.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
       "id": "comp-939071925e22",
       "name": "虚假职位招聘预测",
       "organizer": "DataFountain",
@@ -977,6 +1024,50 @@
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
+    },
+    {
+      "id": "comp-e1aeefee5d5f",
+      "name": "“鲁信杯”第一届山东省“人工智能+产教应用”大赛",
+      "organizer": "未注明",
+      "organizer_tier": "other",
+      "domains": [
+        "人工智能",
+        "教育创新",
+        "产业创新",
+        "金融创新"
+      ],
+      "official_url": "https://aic.sdifs.com",
+      "source_urls": [
+        "https://aic.sdifs.com",
+        "https://news.iqilu.com/shandong/kejiaoshehui/20260915/5944682.shtml"
+      ],
+      "sources": [
+        "wechat_search:bing_rss"
+      ],
+      "summary": "面向全国征集AI应用成果，设教育、产业、金融、新媒体四大赛道，报名已开启。",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "未注明",
+      "extra_perks": [],
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "schedule_summary": "2026-09-15报名通道开启，项目作品正在征集中，具体截止时间未注明。",
+      "location": "线上赛事专区（https://aic.sdifs.com）",
+      "participation_mode": "登录大赛线上赛事专区直接报名并提交参赛材料",
+      "eligibility": "全国高校师生、教育科研院所、企业及金融机构",
+      "student_friendly": true,
+      "priority_score": 24.0,
+      "score_breakdown": {
+        "organizer": 12.0,
+        "prize": 4.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 0.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
     }
   ],
   "seen_urls": {
@@ -1009,6 +1100,20 @@
     "https://www.sohu.com/a/1108451593_115433": "2026-12-23",
     "https://cj.sina.com.cn/articles/view/7915963911/1d7d40607001017wdm": "2026-12-23",
     "https://finance.ifeng.com/c/8yZuVadxYZq": "2026-12-23",
-    "https://cj.sina.com.cn/articles/view/1650111241/625ab30902001idsl": "2026-12-23"
+    "https://cj.sina.com.cn/articles/view/1650111241/625ab30902001idsl": "2026-12-23",
+    "https://www.36kr.com/p/4079400624411521": "2026-12-23",
+    "https://www.sohu.com/a/1117678604_122066679": "2026-12-23",
+    "https://news.qq.com/rain/a/20261206A0CDAW00": "2026-12-23",
+    "https://www.donews.com/news/detail/4/4627236.html": "2026-12-23",
+    "https://finance.sina.com.cn/roll/2026-04-17/doc-inhuvkxa0889715.shtml": "2026-12-23",
+    "https://cn.chinadaily.com.cn/a/202504/29/WS681092c0a310205377031029.html": "2026-12-23",
+    "https://finance.sina.com.cn/tjhz/2025-04-24/doc-ineufnmc3692829.shtml": "2026-12-23",
+    "https://news.sina.com.cn/sx/2025-12-06/detail-infzvwzp3940389.shtml": "2026-12-23",
+    "https://www.sohu.com/a/1116687162_121106991": "2026-12-23",
+    "https://www.sohu.com/a/1111392295_121124361": "2026-12-23",
+    "https://cj.sina.com.cn/articles/view/6456450127/180d59c4f02002fhs7": "2026-12-23",
+    "https://finance.sina.com.cn/jjxw/2026-10-10/doc-iniutcvm6127440.shtml": "2026-12-23",
+    "https://news.iqilu.com/shandong/kejiaoshehui/20260915/5944682.shtml": "2026-12-23",
+    "https://news.yunnan.cn/system/2026/08/19/034129901.shtml": "2026-12-23"
   }
 }
