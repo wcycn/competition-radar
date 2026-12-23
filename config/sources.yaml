@@ -1,0 +1,84 @@
+# 信息源配置（单个源出错不会中断整体推送）
+platforms:
+  tianchi:
+    enabled: true
+    label: "阿里天池"
+    max_pages: 2
+    page_size: 20
+
+  modelscope:
+    enabled: true
+    label: "魔搭社区"
+    max_pages: 2
+    page_size: 20
+
+  datafountain:
+    enabled: true
+    label: "DataFountain"
+    max_pages: 2
+    page_size: 20
+
+  aistudio:
+    enabled: true
+    label: "百度飞桨 AI Studio"
+    max_pages: 2
+    page_size: 20
+
+  kaggle:
+    enabled: true
+    label: "Kaggle"
+    max_items: 20
+
+# 通道 2：长尾大厂官网 + 微信公众号定向搜索（支持 {year} / {next_year} 动态年份占位符）
+web_search:
+  enabled: true
+  max_results_per_query: 6
+  max_new_urls_per_run: 15
+  queries:
+    - name: "华为昇腾与国产算子大赛"
+      query: "华为 昇腾 算子 大赛 报名 奖金 {year}"
+      rss_query: "华为 昇腾 大赛"
+    - name: "国产芯片与AI Infra赛事"
+      query: "(华为鲲鹏 OR 寒武纪 OR 摩尔线程 OR 昇思 OR 沐曦) (算子 OR AI OR 挑战赛) 大赛 奖金 {year}"
+      rss_query: "AI 算子 大赛"
+    - name: "中国互联网大厂AI算法赛"
+      query: "(字节跳动 OR 腾讯 OR 阿里 OR 百度 OR 美团 OR 蚂蚁 OR 小米 OR 京东) (AI大赛 OR 算法大赛 OR 黑客松 OR 挑战赛) 奖金 报名 {year}"
+      rss_query: "人工智能 大赛 奖金"
+    - name: "大模型与黑客松赛事"
+      query: "(智谱 OR 商汤 OR 讯飞 OR 宇树 OR 地平线 OR 小鹏) (大模型 OR 自动驾驶 OR 具身智能) 大赛 奖金 {year}"
+      rss_query: "大模型 黑客松 报名"
+    - name: "CCF与权威高校高奖赛"
+      query: "(CCF OR 全国大学生) (系统能力 OR 并行计算 OR 人工智能 OR 编译) 大赛 报名 {year}"
+      rss_query: "CCF 算法 大赛"
+    - name: "微信公众号-大厂与昇腾赛事"
+      query: "site:mp.weixin.qq.com (昇腾 OR 华为 OR 腾讯 OR 字节 OR 阿里 OR 百度 OR CCF OR Datawhale) (算子大赛 OR 算法大赛 OR AI大赛 OR 挑战赛) 奖金"
+      rss_query: "微信 人工智能 大赛 报名"
+    - name: "微信公众号-高校与高奖金AI赛"
+      query: "site:mp.weixin.qq.com (奖金 OR 奖池) (AI大赛 OR 黑客松 OR 算法挑战赛 OR 创新大赛) 报名"
+      rss_query: "AI 挑战赛 奖池"
+
+# 通道 3：自定义 RSS 订阅（可无缝接入 WeWe-RSS 订阅的微信公众号或科技媒体 RSS）
+rss_feeds:
+  enabled: true
+  max_items_per_feed: 15
+  # 仅保留标题或摘要包含以下任意关键词的 RSS 条目，避免普通新闻进入 LLM 抽取
+  keyword_filter:
+    - "大赛"
+    - "挑战赛"
+    - "竞赛"
+    - "黑客松"
+    - "Hackathon"
+    - "Challenge"
+    - "Competition"
+    - "算子"
+    - "奖池"
+    - "奖金"
+  feeds:
+    # 示例：以后部署 WeWe-RSS 或找到公众号 RSS 源后，取消注释并填入 URL 即可
+    # - name: "微信公众号-昇腾社区"
+    #   url: "https://your-wewe-rss.example.com/feeds/MP_WXS_xxxxxx.atom"
+    #   source_hint: "wechat_rss"
+    # - name: "微信公众号-Datawhale"
+    #   url: "https://your-wewe-rss.example.com/feeds/MP_WXS_yyyyyy.atom"
+    #   source_hint: "wechat_rss"
+    []

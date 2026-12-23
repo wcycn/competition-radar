@@ -1,0 +1,177 @@
+# 奖金导向综合评分与推送规则（总分 100 分）
+scoring:
+  # 1. 主办方梯队（满分 40 分）
+  organizer_weights:
+    cn_big_tech: 40         # 中国一线大厂与国产芯片/算力厂商
+    cn_ai_or_ccf: 30        # 中国 AI 独角兽、CCF/国家级学会、重点高校联合赛
+    intl_big_tech: 24       # 国际一线大厂、Kaggle、顶会 Challenge
+    other: 12               # 其他社区或地方赛事
+
+  # 中国大厂与国产算力关键词白名单（命中主办方或标题即归为 cn_big_tech）
+  cn_big_tech_keywords:
+    - "华为"
+    - "昇腾"
+    - "Ascend"
+    - "CANN"
+    - "昇思"
+    - "MindSpore"
+    - "鲲鹏"
+    - "鸿蒙"
+    - "阿里"
+    - "天池"
+    - "达摩院"
+    - "魔搭"
+    - "ModelScope"
+    - "蚂蚁"
+    - "腾讯"
+    - "混元"
+    - "字节"
+    - "抖音"
+    - "火山引擎"
+    - "豆包"
+    - "百度"
+    - "飞桨"
+    - "文心"
+    - "PaddlePaddle"
+    - "讯飞"
+    - "科大讯飞"
+    - "美团"
+    - "京东"
+    - "小米"
+    - "网易"
+    - "快手"
+    - "滴滴"
+    - "商汤"
+    - "寒武纪"
+    - "摩尔线程"
+    - "壁仞"
+    - "沐曦"
+    - "海光"
+    - "中国移动"
+    - "中国电信"
+    - "中国联通"
+    - "中兴"
+    - "大疆"
+    - "比亚迪"
+    - "小鹏"
+    - "蔚来"
+    - "理想"
+
+  # 中国 AI 独角兽 / 权威学会白名单（命中归为 cn_ai_or_ccf）
+  cn_ai_or_ccf_keywords:
+    - "CCF"
+    - "中国计算机学会"
+    - "中国人工智能学会"
+    - "CAAI"
+    - "智谱"
+    - "月之暗面"
+    - "Kimi"
+    - "MiniMax"
+    - "阶跃星辰"
+    - "零一万物"
+    - "百川"
+    - "DeepSeek"
+    - "深度求索"
+    - "宇树"
+    - "地平线"
+    - "鹏城实验室"
+    - "上海人工智能实验室"
+    - "智源"
+    - "Datawhale"
+    - "全国大学生"
+    - "中国软件杯"
+    - "工信部"
+    - "蓝桥杯"
+
+  # 国际大厂与顶会白名单（命中归为 intl_big_tech）
+  intl_big_tech_keywords:
+    - "Google"
+    - "DeepMind"
+    - "NVIDIA"
+    - "Meta"
+    - "Microsoft"
+    - "OpenAI"
+    - "Anthropic"
+    - "Amazon"
+    - "AWS"
+    - "Apple"
+    - "Kaggle"
+    - "NeurIPS"
+    - "CVPR"
+    - "ICML"
+    - "ICLR"
+    - "ICCV"
+    - "ECCV"
+    - "ACL"
+    - "AAAI"
+    - "KDD"
+
+  # 2. 奖池分档（满分 40 分，按折合人民币元计算）
+  prize_tiers:
+    - min_cny: 1000000
+      score: 40
+    - min_cny: 500000
+      score: 35
+    - min_cny: 200000
+      score: 30
+    - min_cny: 100000
+      score: 26
+    - min_cny: 50000
+      score: 22
+    - min_cny: 10000
+      score: 14
+    - min_cny: 1
+      score: 6
+  unknown_prize_big_tech_score: 15
+  unknown_prize_other_score: 4
+
+  # 3. 在校生红利与附加价值（满分 12 分）
+  student_bonus: 8
+  perks_bonus: 4
+  perks_keywords:
+    - "绿卡"
+    - "绿色通道"
+    - "直通"
+    - "实习"
+    - "校招"
+    - "offer"
+    - "算力"
+    - "GPU"
+    - "NPU"
+    - "开发板"
+
+  # 4. 个人兴趣领域加权（满分 8 分，可按你的擅长方向自由修改）
+  focus_domain_bonus: 8
+  focus_domain_keywords:
+    - "算子"
+    - "CUDA"
+    - "Triton"
+    - "CANN"
+    - "昇腾"
+    - "AI Infra"
+    - "推理优化"
+    - "编译"
+    - "系统"
+    - "并行"
+    - "大模型"
+    - "LLM"
+    - "Agent"
+    - "智能体"
+    - "自动驾驶"
+    - "具身"
+    - "多模态"
+    - "视觉"
+    - "CV"
+
+# 推送与截止提醒规则
+digest:
+  timezone: "Asia/Shanghai"
+  # 距离报名/初赛截止剩余天数里程碑（同一里程碑仅提醒一次）
+  reminder_milestones: [7, 3, 1]
+  # 周几附带 Top 10 当前在办高奖金中国大厂汇总（0=周一 ... 6=周日）
+  weekly_summary_weekday: 0
+  weekly_top_n: 10
+  # 无新发现、无截止提醒、且非周一时，是否静默跳过发信
+  skip_if_empty: true
+  # 非高优赛事（如无奖池或非大厂赛）在邮件底部折叠区最多展示条数
+  secondary_max_items: 15

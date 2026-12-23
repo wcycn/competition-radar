@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ subject }}</title>
+</head>
+<body style="margin:0;padding:0;background-color:#f3f5f9;font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei','Helvetica Neue',Arial,sans-serif;color:#1f2937;">
+  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="background-color:#f3f5f9;padding:20px 10px;">
+    <tr>
+      <td align="center">
+        <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="max-width:720px;background-color:#ffffff;border-radius:14px;overflow:hidden;box-shadow:0 4px 18px rgba(15,23,42,0.06);">
+          <!-- Header -->
+          <tr>
+            <td style="background:linear-gradient(135deg,#0f172a 0%,#1d4ed8 100%);padding:24px 28px;color:#ffffff;">
+              <div style="font-size:12px;letter-spacing:1px;text-transform:uppercase;opacity:0.85;">Competition Radar · 每日竞赛奖金情报</div>
+              <h1 style="margin:8px 0 6px;font-size:22px;line-height:1.35;font-weight:700;">{{ today_str }} 计算机 / AI 竞赛日报</h1>
+              <div style="font-size:13px;opacity:0.92;">
+                🆕 今日新发现 <strong>{{ primary_new|length + secondary_new|length }}</strong> 场
+                &nbsp;·&nbsp;
+                ⏰ 即将截止提醒 <strong>{{ reminders|length }}</strong> 场
+                {% if top_prize_label %}
+                &nbsp;·&nbsp;
+                💰 今日最高奖池 <strong>{{ top_prize_label }}</strong>
+                {% endif %}
+              </div>
+            </td>
+          </tr>
+
+          <tr>
+            <td style="padding:22px 24px;">
+              <!-- Section 1: Urgent Deadline Reminders -->
+              {% if reminders %}
+              <div style="margin-bottom:26px;">
+                <h2 style="margin:0 0 12px;font-size:16px;color:#b91c1c;border-left:4px solid #dc2626;padding-left:10px;">
+                  ⏰ 即将截止提醒（距截止 7 / 3 / 1 天）
+                </h2>
+                {% for item in reminders %}
+                <div style="border:1px solid #fecaca;background-color:#fef2f2;border-radius:10px;padding:14px 16px;margin-bottom:10px;">
+                  <div style="font-size:15px;font-weight:700;color:#991b1b;margin-bottom:6px;">
+                    [剩余 {{ item.days_left }} 天] {{ item.comp.name }}
+                  </div>
+                  <div style="font-size:13px;color:#374151;line-height:1.6;">
+                    <strong>主办方：</strong>{{ item.comp.organizer }} &nbsp;|&nbsp;
+                    <strong>奖金：</strong><span style="color:#b45309;font-weight:700;">{{ item.comp.prize_text }}</span><br/>
+                    <strong>截止日期：</strong>{{ item.comp.registration_deadline or item.comp.submission_deadline }} &nbsp;|&nbsp;
+                    <strong>地点：</strong>{{ item.comp.location }}<br/>
+                    <strong>参赛方式：</strong>{{ item.comp.participation_mode }}
+                  </div>
+                  <div style="margin-top:10px;">
+                    <a href="{{ item.comp.official_url }}" target="_blank" style="display:inline-block;background-color:#dc2626;color:#ffffff;text-decoration:none;font-size:12px;font-weight:600;padding:7px 14px;border-radius:6px;">
+                      立即查看官网并报名 →
+                    </a>
+                  </div>
+                </div>
+                {% endfor %}
+              </div>
+              {% endif %}
+
+              <!-- Section 2: Primary New Discoveries (Big Tech & High Prize First) -->
+              {% if primary_new %}
+              <div style="margin-bottom:26px;">
+                <h2 style="margin:0 0 12px;font-size:16px;color:#0f172a;border-left:4px solid #2563eb;padding-left:10px;">
+                  🆕 今日重点新发现（按中国大厂 &amp; 奖金优先排序）
+                </h2>
+                {% for comp in primary_new %}
+                <div style="border:1px solid #e5e7eb;border-radius:10px;padding:16px 18px;margin-bottom:12px;background-color:#ffffff;">
+                  <div style="margin-bottom:8px;">
+                    {% if comp.organizer_tier == 'cn_big_tech' %}
+                    <span style="display:inline-block;background:#dbeafe;color:#1d4ed8;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-right:4px;">中国大厂</span>
+                    {% elif comp.organizer_tier == 'cn_ai_or_ccf' %}
+                    <span style="display:inline-block;background:#ede9fe;color:#6d28d9;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-right:4px;">学会/AI独角兽</span>
+                    {% elif comp.organizer_tier == 'intl_big_tech' %}
+                    <span style="display:inline-block;background:#e0f2fe;color:#0369a1;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-right:4px;">国际/顶会</span>
+                    {% endif %}
+
+                    {% if comp.prize_pool_cny %}
+                    <span style="display:inline-block;background:#fef3c7;color:#b45309;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-right:4px;">💰 {{ comp.prize_text }}</span>
+                    {% endif %}
+
+                    <span style="display:inline-block;background:#f3f4f6;color:#4b5563;font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;">推荐分 {{ comp.priority_score }}</span>
+                  </div>
+
+                  <div style="font-size:16px;font-weight:700;color:#111827;line-height:1.4;margin-bottom:8px;">
+                    {{ loop.index }}. {{ comp.name }}
+                  </div>
+
+                  {% if comp.summary %}
+                  <div style="font-size:13px;color:#4b5563;line-height:1.55;margin-bottom:10px;">
+                    {{ comp.summary }}
+                  </div>
+                  {% endif %}
+
+                  <table role="presentation" width="100%" cellspacing="0" cellpadding="0" style="font-size:13px;color:#374151;line-height:1.65;">
+                    <tr>
+                      <td style="width:76px;color:#6b7280;vertical-align:top;">主办方</td>
+                      <td><strong>{{ comp.organizer }}</strong></td>
+                    </tr>
+                    <tr>
+                      <td style="color:#6b7280;vertical-align:top;">所属领域</td>
+                      <td>{{ comp.domains | join(' / ') }}</td>
+                    </tr>
+                    <tr>
+                      <td style="color:#6b7280;vertical-align:top;">奖金福利</td>
+                      <td><strong style="color:#b45309;">{{ comp.prize_text }}</strong>{% if comp.extra_perks %}（{{ comp.extra_perks | join('、') }}）{% endif %}</td>
+                    </tr>
+                    <tr>
+                      <td style="color:#6b7280;vertical-align:top;">时间节点</td>
+                      <td>
+                        {{ comp.schedule_summary }}
+                        {% set d_left = comp.days_left(today) %}
+                        {% if d_left is not none %}
+                        <strong style="color:{% if d_left <= 7 %}#dc2626{% else %}#059669{% endif %};">（距截止 {{ d_left }} 天）</strong>
+                        {% endif %}
+                      </td>
+                    </tr>
+                    <tr>
+                      <td style="color:#6b7280;vertical-align:top;">比赛地点</td>
+                      <td>{{ comp.location }}</td>
+                    </tr>
+                    <tr>
+                      <td style="color:#6b7280;vertical-align:top;">参赛方式</td>
+                      <td>{{ comp.participation_mode }}（资格：{{ comp.eligibility }}）</td>
+                    </tr>
+                  </table>
+
+                  <div style="margin-top:12px;">
+                    <a href="{{ comp.official_url }}" target="_blank" style="display:inline-block;background-color:#2563eb;color:#ffffff;text-decoration:none;font-size:12px;font-weight:600;padding:8px 15px;border-radius:6px;">
+                      查看官方信息与报名 →
+                    </a>
+                    <span style="font-size:11px;color:#9ca3af;margin-left:10px;">来源：{{ comp.sources | join(', ') }}</span>
+                  </div>
+                </div>
+                {% endfor %}
+              </div>
+              {% endif %}
+
+              <!-- Section 3: Secondary / Other New Competitions -->
+              {% if secondary_new %}
+              <div style="margin-bottom:26px;">
+                <h2 style="margin:0 0 10px;font-size:15px;color:#374151;border-left:4px solid #9ca3af;padding-left:10px;">
+                  📌 其他新发现赛事（按序排列）
+                </h2>
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="6" style="border-collapse:collapse;font-size:12px;color:#374151;">
+                  <tr style="background:#f9fafb;border-bottom:1px solid #e5e7eb;text-align:left;">
+                    <th style="padding:8px;">赛事名称</th>
+                    <th style="padding:8px;">领域 / 主办</th>
+                    <th style="padding:8px;">奖金</th>
+                    <th style="padding:8px;">截止</th>
+                  </tr>
+                  {% for comp in secondary_new %}
+                  <tr style="border-bottom:1px solid #f3f4f6;">
+                    <td style="padding:8px;">
+                      <a href="{{ comp.official_url }}" target="_blank" style="color:#1d4ed8;text-decoration:none;font-weight:600;">{{ comp.name }}</a>
+                    </td>
+                    <td style="padding:8px;">{{ comp.domains | join('/') }}<br/><span style="color:#6b7280;">{{ comp.organizer }}</span></td>
+                    <td style="padding:8px;color:#b45309;font-weight:600;">{{ comp.prize_text }}</td>
+                    <td style="padding:8px;">{{ comp.registration_deadline or '见官网' }}</td>
+                  </tr>
+                  {% endfor %}
+                </table>
+              </div>
+              {% endif %}
+
+              <!-- Section 4: Weekly Active Top 10 Big-Tech High-Prize Summary -->
+              {% if weekly_top %}
+              <div style="margin-bottom:24px;">
+                <h2 style="margin:0 0 10px;font-size:15px;color:#0f172a;border-left:4px solid #f59e0b;padding-left:10px;">
+                  🏆 当前仍可报名的高奖金 Top {{ weekly_top|length }} 速览
+                </h2>
+                <table role="presentation" width="100%" cellspacing="0" cellpadding="6" style="border-collapse:collapse;font-size:12px;color:#374151;">
+                  <tr style="background:#fffbeb;border-bottom:1px solid #fde68a;text-align:left;">
+                    <th style="padding:8px;">#</th>
+                    <th style="padding:8px;">比赛名</th>
+                    <th style="padding:8px;">主办方</th>
+                    <th style="padding:8px;">奖金</th>
+                    <th style="padding:8px;">截止</th>
+                  </tr>
+                  {% for comp in weekly_top %}
+                  <tr style="border-bottom:1px solid #f3f4f6;">
+                    <td style="padding:8px;font-weight:700;">{{ loop.index }}</td>
+                    <td style="padding:8px;">
+                      <a href="{{ comp.official_url }}" target="_blank" style="color:#1d4ed8;text-decoration:none;font-weight:600;">{{ comp.name }}</a>
+                    </td>
+                    <td style="padding:8px;">{{ comp.organizer }}</td>
+                    <td style="padding:8px;color:#b45309;font-weight:700;">{{ comp.prize_text }}</td>
+                    <td style="padding:8px;">{{ comp.registration_deadline or '见官网' }}</td>
+                  </tr>
+                  {% endfor %}
+                </table>
+              </div>
+              {% endif %}
+
+              <!-- Source Health Footer -->
+              <div style="border-top:1px solid #e5e7eb;padding-top:14px;font-size:11px;color:#6b7280;line-height:1.7;">
+                <div><strong>本次信源健康度：</strong>
+                  {% for h in health_list %}
+                    <span style="margin-right:8px;">{% if h.ok %}✅{% else %}⚠️{% endif %} {{ h.name }}({{ h.fetched_count }})</span>
+                  {% endfor %}
+                </div>
+                <div style="margin-top:4px;">由 GitHub Actions · Competition Radar 自动生成。如需调整权重、新增微信公众号 RSS 或修改提醒节点，请编辑仓库中的 <code>config/</code> 配置。</div>
+              </div>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
