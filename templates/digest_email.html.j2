@@ -78,6 +78,11 @@
                     <span style="display:inline-block;background:#fef3c7;color:#b45309;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-right:4px;">💰 {{ comp.prize_text }}</span>
                     {% endif %}
 
+                    {% set campus_blob = (comp.name ~ ' ' ~ comp.eligibility ~ ' ' ~ comp.summary) %}
+                    {% if '校赛' in campus_blob or '校园赛' in campus_blob or '高校赛道' in campus_blob or '高校赛' in campus_blob or '智能基座' in campus_blob or '学生赛道' in campus_blob %}
+                    <span style="display:inline-block;background:#dcfce7;color:#15803d;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;margin-right:4px;">🎓 校赛/高校赛道</span>
+                    {% endif %}
+
                     <span style="display:inline-block;background:#f3f4f6;color:#4b5563;font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;">推荐分 {{ comp.priority_score }}</span>
                   </div>
 

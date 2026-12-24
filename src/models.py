@@ -92,6 +92,7 @@ class CompetitionStore(BaseModel):
     """Top-level JSON schema stored in data/competitions.json."""
 
     updated_at: str = ""
+    last_digest_date: str | None = None  # YYYY-MM-DD (local timezone) of last delivered daily digest
     competitions: list[Competition] = Field(default_factory=list)
     seen_urls: dict[str, str] = Field(default_factory=dict)  # normalized_url -> YYYY-MM-DD
 

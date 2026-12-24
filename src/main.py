@@ -100,6 +100,7 @@ def run_pipeline(
     force_weekly: bool = False,
     no_web_search: bool = False,
     preview_all: bool = False,
+    skip_if_sent_today: bool = False,
 ) -> dict[str, Any]:
     load_dotenv(ROOT_DIR / ".env")
     sources_cfg = load_yaml(CONFIG_DIR / "sources.yaml")
@@ -112,6 +113,19 @@ def run_pipeline(
     today: date = now_local.date()
 
     store = load_store(DATA_PATH)
+    if skip_if_sent_today and not dry_run and not test_email and store.last_digest_date == today.isoformat():
+        print(f"[SKIP] Daily digest already sent today ({today.isoformat()}); backup schedule skipped.")
+        return {
+            "today": today.isoformat(),
+            "total_open": sum(1 for c in store.competitions if c.status == "open"),
+            "new_count": 0,
+            "reminder_count": 0,
+            "weekly_count": 0,
+            "email_sent": False,
+            "skipped_already_sent_today": True,
+            "preview_path": "",
+            "subject": "",
+        }
     collectors = build_collectors(sources_cfg, enable_web_search=not no_web_search)
 
     raw_candidates: list[RawCandidate] = []
@@ -161,8 +175,9 @@ def run_pipeline(
     reminders = select_deadline_reminders(ranked_all, today, milestones)
 
     is_weekly_day = today.weekday() == int(digest_cfg.get("weekly_summary_weekday", 0))
+    skip_if_empty = bool(digest_cfg.get("skip_if_empty", True))
     weekly_top: list[Competition] = []
-    if force_weekly or is_weekly_day:
+    if force_weekly or is_weekly_day or (not skip_if_empty and not new_to_notify and not reminders):
         top_n = int(digest_cfg.get("weekly_top_n", 10))
         weekly_top = [c for c in ranked_all if c.status == "open"][:top_n]
 
@@ -181,7 +196,6 @@ def run_pipeline(
     preview_path.write_text(html_body, encoding="utf-8")
 
     has_content = bool(new_to_notify or reminders or weekly_top)
-    skip_if_empty = bool(digest_cfg.get("skip_if_empty", True))
     email_sent = False
 
     if test_email:
@@ -201,6 +215,7 @@ def run_pipeline(
     # Persist notification state only on non-dry-run executions
     if not dry_run:
         if email_sent:
+            store.last_digest_date = today.isoformat()
             for c in new_to_notify:
                 c.notified_new = True
             for r in reminders:
@@ -230,6 +245,11 @@ def main() -> None:
     parser.add_argument("--test-email", action="store_true", help="Send a test email immediately using current SMTP/Resend settings.")
     parser.add_argument("--force-weekly", action="store_true", help="Include the Top 10 active summary table regardless of weekday.")
     parser.add_argument("--no-web-search", action="store_true", help="Disable web/WeChat search channel for this run.")
+    parser.add_argument(
+        "--skip-if-sent-today",
+        action="store_true",
+        help="Skip immediately if a digest was already delivered today (used by backup cron schedule).",
+    )
     args = parser.parse_args()
 
     result = run_pipeline(
@@ -238,6 +258,7 @@ def main() -> None:
         force_weekly=args.force_weekly,
         no_web_search=args.no_web_search,
         preview_all=args.preview_all,
+        skip_if_sent_today=args.skip_if_sent_today,
     )
     print(json.dumps(result, ensure_ascii=False, indent=2))
 

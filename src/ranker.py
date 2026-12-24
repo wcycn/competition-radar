@@ -69,7 +69,10 @@ class CompetitionRanker:
 
         student_score = 0.0
         if comp.student_friendly:
-            if any(k in combined_text for k in ("高校", "大学生", "在校生", "学生赛道", "校园")):
+            if any(
+                k in combined_text
+                for k in ("高校", "大学生", "在校生", "学生赛道", "高校赛道", "校园", "校赛", "智能基座")
+            ):
                 student_score = self.student_bonus
             else:
                 student_score = round(self.student_bonus * 0.5, 1)

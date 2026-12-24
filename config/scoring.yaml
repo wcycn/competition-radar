@@ -10,13 +10,16 @@ scoring:
   # 中国大厂与国产算力关键词白名单（命中主办方或标题即归为 cn_big_tech）
   cn_big_tech_keywords:
     - "华为"
+    - "华为云"
     - "昇腾"
     - "Ascend"
     - "CANN"
     - "昇思"
     - "MindSpore"
     - "鲲鹏"
+    - "Kunpeng"
     - "鸿蒙"
+    - "智能基座"
     - "阿里"
     - "天池"
     - "达摩院"
@@ -79,6 +82,8 @@ scoring:
     - "智源"
     - "Datawhale"
     - "全国大学生"
+    - "中国高校计算机大赛"
+    - "华为杯"
     - "中国软件杯"
     - "工信部"
     - "蓝桥杯"
@@ -132,6 +137,7 @@ scoring:
     - "绿卡"
     - "绿色通道"
     - "直通"
+    - "内推"
     - "实习"
     - "校招"
     - "offer"
@@ -144,12 +150,20 @@ scoring:
   focus_domain_bonus: 8
   focus_domain_keywords:
     - "算子"
+    - "Ascend C"
     - "CUDA"
     - "Triton"
     - "CANN"
     - "昇腾"
+    - "鲲鹏"
+    - "昇思"
+    - "MindSpore"
+    - "鸿蒙"
+    - "智能基座"
     - "AI Infra"
     - "推理优化"
+    - "高性能计算"
+    - "HPC"
     - "编译"
     - "系统"
     - "并行"
@@ -171,7 +185,7 @@ digest:
   # 周几附带 Top 10 当前在办高奖金中国大厂汇总（0=周一 ... 6=周日）
   weekly_summary_weekday: 0
   weekly_top_n: 10
-  # 无新发现、无截止提醒、且非周一时，是否静默跳过发信
-  skip_if_empty: true
+  # 无新发现、无截止提醒、且非周一时，是否静默跳过发信（false = 每天固定发一封，无新增时附带当前 Top 10 速览）
+  skip_if_empty: false
   # 非高优赛事（如无奖池或非大厂赛）在邮件底部折叠区最多展示条数
   secondary_max_items: 15

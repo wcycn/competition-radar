@@ -33,6 +33,7 @@ def test_parse_prize_to_cny() -> None:
 def test_recap_noise_filter() -> None:
     assert is_likely_recap_noise("真机砺剑，淬火成钢——首届昇腾算子黑客松大赛收官") is True
     assert is_likely_recap_noise("2026 华为昇腾 CANN 算子大赛正式开启报名，总奖金100万") is False
+    assert is_likely_recap_noise("2026 华为昇腾与鲲鹏高校校赛报名通知，一等奖 2000 元") is False
     assert is_likely_recap_noise("某科技公司发布季度财报") is True
 
 
@@ -120,6 +121,36 @@ def test_prize_first_big_tech_ranking() -> None:
     assert [c.id for c in ranked] == ["hw", "kg", "sm"]
     assert ranked[0].organizer_tier == "cn_big_tech"
     assert ranked[0].priority_score >= 95.0
+
+
+def test_huawei_campus_ascend_kunpeng_scoring_and_badge() -> None:
+    ranker = CompetitionRanker(load_scoring_cfg())
+    campus = Competition(
+        id="hw-campus",
+        name="2026 华为昇腾与鲲鹏智能基座高校校赛",
+        organizer="华为",
+        domains=["计算机系统 / 并行计算"],
+        official_url="https://www.hikunpeng.com/campus/2026",
+        prize_pool_cny=10_000,
+        prize_text="总奖金 1 万元（一等奖 2000 元 + 华为内推）",
+        eligibility="全国高校在校生",
+        student_friendly=True,
+    )
+    scored = ranker.score_one(campus)
+    assert scored.organizer_tier == "cn_big_tech"
+    assert scored.score_breakdown["student_and_perks"] == 12.0
+    assert scored.score_breakdown["focus_domain"] == 8.0
+    assert scored.priority_score >= 70.0
+
+    _, html = render_digest_email(
+        template_dir=ROOT / "templates",
+        today=date(2026, 12, 23),
+        new_competitions=[scored],
+        reminders=[],
+        weekly_top=[],
+        health_list=[],
+    )
+    assert "校赛/高校赛道" in html
 
 
 def test_deadline_reminders_milestone_dedup() -> None:
@@ -216,3 +247,47 @@ def test_render_digest_email_contains_required_fields() -> None:
         "总奖金 100 万元",
     ):
         assert expected in html
+
+
+def test_daily_heartbeat_when_no_new_items_and_backup_skip(tmp_path: Path, monkeypatch) -> None:
+    import src.main as main_mod
+    from src.models import CompetitionStore
+
+    today = date(2026, 12, 24)
+    comp = Competition(
+        id="hw-top",
+        name="华为昇腾算子开发大赛 2026",
+        organizer="华为昇腾",
+        organizer_tier="cn_big_tech",
+        official_url="https://www.hiascend.com/match/2026",
+        prize_pool_cny=1_000_000,
+        prize_text="总奖金 100 万元",
+        notified_new=True,
+        status="open",
+    )
+    subject, html = render_digest_email(
+        template_dir=ROOT / "templates",
+        today=today,
+        new_competitions=[],
+        reminders=[],
+        weekly_top=[comp],
+        health_list=[],
+    )
+    assert "今日无新增" in subject
+    assert "Top 1 速览" in subject
+    assert "华为昇腾算子开发大赛 2026" in html
+
+    # Verify backup cron skips immediately if last_digest_date == today
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+
+    today_cn = datetime.now(ZoneInfo("Asia/Shanghai")).date().isoformat()
+    store_file = tmp_path / "competitions.json"
+    main_mod.save_store(
+        store_file,
+        CompetitionStore(last_digest_date=today_cn, competitions=[comp]),
+    )
+    monkeypatch.setattr(main_mod, "DATA_PATH", store_file)
+    res = main_mod.run_pipeline(skip_if_sent_today=True)
+    assert res["email_sent"] is False
+    assert res["skipped_already_sent_today"] is True

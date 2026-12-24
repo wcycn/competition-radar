@@ -78,7 +78,9 @@ def render_digest_email(
     if reminders:
         parts.append(f"⏰ {len(reminders)} 场即将截止")
     if weekly_top and not total_new and not reminders:
-        parts.append(f"🏆 本周高奖金 Top {len(weekly_top)} 速览")
+        parts.append(f"📋 今日无新增 · 在报高奖金 Top {len(weekly_top)} 速览")
+    elif not total_new and not reminders:
+        parts.append("📋 今日暂无新增赛事")
     subject = " ".join(parts)
 
     env = Environment(
