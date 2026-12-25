@@ -1,5 +1,6 @@
 {
-  "updated_at": "2026-12-23T19:28:59+08:00",
+  "updated_at": "2026-12-25T14:58:25+08:00",
+  "last_digest_date": "2026-12-25",
   "competitions": [
     {
       "id": "comp-6faf18c3e979",
@@ -36,7 +37,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-25",
       "notified_new": true,
       "reminded_days": [
         7
@@ -78,7 +79,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-25",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -118,7 +119,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-25",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -158,7 +159,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-25",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -198,7 +199,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-25",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -238,9 +239,11 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-25",
       "notified_new": true,
-      "reminded_days": [],
+      "reminded_days": [
+        7
+      ],
       "status": "open"
     },
     {
@@ -278,9 +281,11 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-25",
       "notified_new": true,
-      "reminded_days": [],
+      "reminded_days": [
+        7
+      ],
       "status": "open"
     },
     {
@@ -323,7 +328,7 @@
       "reminded_days": [
         1
       ],
-      "status": "open"
+      "status": "closed"
     },
     {
       "id": "comp-ce7c146e781d",
@@ -365,7 +370,7 @@
       "reminded_days": [
         1
       ],
-      "status": "open"
+      "status": "closed"
     },
     {
       "id": "comp-ef2258edbd8c",
@@ -402,7 +407,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-25",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -442,7 +447,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-25",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -482,9 +487,11 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-25",
       "notified_new": true,
-      "reminded_days": [],
+      "reminded_days": [
+        7
+      ],
       "status": "open"
     },
     {
@@ -522,7 +529,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-25",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -562,7 +569,7 @@
         "focus_domain": 0.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-25",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -602,7 +609,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-25",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -642,7 +649,7 @@
         "focus_domain": 0.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-25",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -682,7 +689,7 @@
         "focus_domain": 0.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-25",
       "notified_new": true,
       "reminded_days": [
         7
@@ -707,7 +714,7 @@
       "summary": "2027 ROS冬季学校（湖南大学站）招生公告：1月17日至20日，诚邀您共赴长沙",
       "prize_pool_cny": null,
       "top_prize_cny": null,
-      "prize_text": "未注明",
+      "prize_text": "0",
       "extra_perks": [],
       "registration_deadline": "2026-12-31",
       "submission_deadline": "2026-12-31",
@@ -724,9 +731,11 @@
         "focus_domain": 0.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-25",
       "notified_new": true,
-      "reminded_days": [],
+      "reminded_days": [
+        7
+      ],
       "status": "open"
     },
     {
@@ -764,10 +773,11 @@
         "focus_domain": 0.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-25",
       "notified_new": true,
       "reminded_days": [
-        7
+        7,
+        3
       ],
       "status": "open"
     },
@@ -806,7 +816,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-25",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -846,7 +856,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "last_checked_at": "2026-12-25",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -891,7 +901,7 @@
       "reminded_days": [
         1
       ],
-      "status": "open"
+      "status": "closed"
     },
     {
       "id": "comp-d3781f0b176a",
@@ -906,19 +916,22 @@
       ],
       "official_url": "https://www.sohu.com/a/1116687162_121106991",
       "source_urls": [
-        "https://www.sohu.com/a/1116687162_121106991"
+        "https://www.sohu.com/a/1116687162_121106991",
+        "https://www.sohu.com/a/1118898133_121309384"
       ],
       "sources": [
-        "wechat_search:bing_rss"
+        "wechat_search:bing_rss",
+        "web_search:bing_rss"
       ],
       "summary": "临沂市首届人工智能创新大赛，设创新、产业、政务三大赛道，面向企事业单位、高校、团队及个人开放报名。",
-      "prize_pool_cny": null,
-      "top_prize_cny": null,
-      "prize_text": "未注明",
+      "prize_pool_cny": 78000,
+      "top_prize_cny": 10000,
+      "prize_text": "奖金总额7.8万元；一等奖每赛道1个共3个，每项10,000元；二等奖每赛道2个共6个，每项5,000元；三等奖每赛道3个共9个，每项2,000元；优胜奖每赛道6个共18个，颁发荣誉证书。",
       "extra_perks": [
         "投融资对接",
         "孵化、场地、算力等资源支持",
-        "就业实习、创业孵化及人才资源对接"
+        "就业实习、创业孵化及人才资源对接",
+        "免费算力资源及技术支持（使用呆马OS）"
       ],
       "registration_deadline": "2027-01-17",
       "submission_deadline": "2027-01-17",
@@ -927,6 +940,53 @@
       "participation_mode": "团队代表不超过5人，每个团队限报1个项目，通过“临沂市人工智能协会”微信公众号报名系统提交项目材料，全程免费。",
       "eligibility": "面向企事业单位、高校、科研院所、创新团队及个人开放，鼓励产学研用多方联合参赛。",
       "student_friendly": true,
+      "priority_score": 46.0,
+      "score_breakdown": {
+        "organizer": 12.0,
+        "prize": 22.0,
+        "student_and_perks": 12.0,
+        "focus_domain": 0.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-25",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-5d846d3d6c97",
+      "name": "首届学军黑客松比赛",
+      "organizer": "杭州学军中学",
+      "organizer_tier": "other",
+      "domains": [
+        "人工智能",
+        "黑客松",
+        "创新开发"
+      ],
+      "official_url": "https://news.qq.com/rain/a/20260911A0CT2K00",
+      "source_urls": [
+        "https://news.qq.com/rain/a/20260911A0CT2K00"
+      ],
+      "sources": [
+        "web_search:bing_rss"
+      ],
+      "summary": "杭州学军中学举办首届48小时黑客松，面向全国12-26岁青少年，免费参赛并提供算力与导师指导。",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "未注明现金奖金；优秀项目可对接校友创投基金获得投资机会，获奖项目可对接产业资源推进孵化，表现突出者有机会获得实习、科研实践机会",
+      "extra_perks": [
+        "免费食宿",
+        "24小时开发场地",
+        "工作坊培训",
+        "免费云端GPU算力"
+      ],
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "schedule_summary": "2026年国庆假期期间举行，48小时开发，最后一天为Demo Day路演；具体报名截止日期未注明",
+      "location": "杭州学军中学（现场活动）",
+      "participation_mode": "从全国报名者中筛选200人，支持中学生、大学生、创业者混合组队，现场从3大命题中选一方向，48小时内借助AI工具完成原型开发与路演",
+      "eligibility": "全国12-26岁青少年，支持中学生、大学生、创业者混合组队",
+      "student_friendly": true,
       "priority_score": 28.0,
       "score_breakdown": {
         "organizer": 12.0,
@@ -934,8 +994,8 @@
         "student_and_perks": 12.0,
         "focus_domain": 0.0
       },
-      "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-23",
+      "first_seen_at": "2026-12-25",
+      "last_checked_at": "2026-12-25",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -1114,6 +1174,26 @@
     "https://cj.sina.com.cn/articles/view/6456450127/180d59c4f02002fhs7": "2026-12-23",
     "https://finance.sina.com.cn/jjxw/2026-10-10/doc-iniutcvm6127440.shtml": "2026-12-23",
     "https://news.iqilu.com/shandong/kejiaoshehui/20260915/5944682.shtml": "2026-12-23",
-    "https://news.yunnan.cn/system/2026/08/19/034129901.shtml": "2026-12-23"
+    "https://news.yunnan.cn/system/2026/08/19/034129901.shtml": "2026-12-23",
+    "https://news.qq.com/rain/a/20261207A06LI000": "2026-12-25",
+    "https://finance.sina.com.cn/jjxw/2024-09-30/doc-incqxmqu2911601.shtml": "2026-12-25",
+    "https://finance.sina.com.cn/roll/2025-12-04/doc-infzqyfh0585257.shtml": "2026-12-25",
+    "https://news.qq.com/rain/a/20230506A09ADS00": "2026-12-25",
+    "https://news.zol.com.cn/1105/11055423.html": "2026-12-25",
+    "https://news.qq.com/rain/a/20260419A0609J00": "2026-12-25",
+    "https://www.sohu.com/a/1118898133_121309384": "2026-12-25",
+    "https://www.msn.cn/zh-cn/news/other/%E7%AC%AC%E5%85%AB%E5%B1%8A%E5%B9%BF%E8%A5%BF%E5%A4%A7%E5%AD%A6%E7%94%9F%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%AE%BE%E8%AE%A1%E5%A4%A7%E8%B5%9B-%E5%9B%9B%E8%B6%B3%E5%A4%9A%E6%A8%A1%E6%80%81%E5%B7%A1%E6%A3%80-%E8%B5%9B%E9%81%93%E5%86%B3%E8%B5%9B%E5%9C%A8%E6%9F%B3%E5%B7%9E%E5%9F%8E%E8%81%8C%E9%99%A2%E4%B8%BE%E8%A1%8C/ar-AA2k6dqg": "2026-12-25",
+    "https://www.sohu.com/a/1119353995_121124027": "2026-12-25",
+    "https://finance.sina.com.cn/jjxw/2026-11-29/doc-inkakine9992917.shtml": "2026-12-25",
+    "https://www.sohu.com/a/389080008_654808": "2026-12-25",
+    "https://qd.ifeng.com/c/8y3UoHW5KkL": "2026-12-25",
+    "https://www.stdaily.com/web/gdxw/2026-11/27/content_620569.html": "2026-12-25",
+    "https://finance.sina.com.cn/stock/t/2026-12-21/doc-inkeweca3141713.shtml": "2026-12-25",
+    "https://wap.stockstar.com/detail/IG2026113000026723": "2026-12-25",
+    "https://www.news.cn/finance/20261201/91cb3429a29f46f7b2bd8f566f564156/c.html": "2026-12-25",
+    "https://news.qq.com/rain/a/20260911A0CT2K00": "2026-12-25",
+    "https://news.qq.com/rain/a/20260928A05SDO00": "2026-12-25",
+    "https://news.qq.com/rain/a/20261105A08YY000": "2026-12-25",
+    "https://gaokao.eol.cn/gzxy/yxdt/202611/t20261106_2791397.shtml": "2026-12-25"
   }
 }
