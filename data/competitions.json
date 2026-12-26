@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T14:58:25+08:00",
-  "last_digest_date": "2026-12-25",
+  "updated_at": "2026-12-26T14:40:11+08:00",
+  "last_digest_date": "2026-12-26",
   "competitions": [
     {
       "id": "comp-6faf18c3e979",
@@ -37,7 +37,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "notified_new": true,
       "reminded_days": [
         7
@@ -79,7 +79,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -119,7 +119,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -159,7 +159,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -199,7 +199,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -239,7 +239,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "notified_new": true,
       "reminded_days": [
         7
@@ -281,7 +281,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "notified_new": true,
       "reminded_days": [
         7
@@ -407,7 +407,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -447,7 +447,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -487,7 +487,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "notified_new": true,
       "reminded_days": [
         7
@@ -529,7 +529,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -569,7 +569,7 @@
         "focus_domain": 0.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -609,7 +609,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -649,7 +649,7 @@
         "focus_domain": 0.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -689,7 +689,7 @@
         "focus_domain": 0.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "notified_new": true,
       "reminded_days": [
         7
@@ -731,7 +731,7 @@
         "focus_domain": 0.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "notified_new": true,
       "reminded_days": [
         7
@@ -773,11 +773,12 @@
         "focus_domain": 0.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "notified_new": true,
       "reminded_days": [
         7,
-        3
+        3,
+        1
       ],
       "status": "open"
     },
@@ -816,7 +817,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -856,7 +857,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-25",
+      "last_checked_at": "2026-12-26",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -1194,6 +1195,17 @@
     "https://news.qq.com/rain/a/20260911A0CT2K00": "2026-12-25",
     "https://news.qq.com/rain/a/20260928A05SDO00": "2026-12-25",
     "https://news.qq.com/rain/a/20261105A08YY000": "2026-12-25",
-    "https://gaokao.eol.cn/gzxy/yxdt/202611/t20261106_2791397.shtml": "2026-12-25"
+    "https://gaokao.eol.cn/gzxy/yxdt/202611/t20261106_2791397.shtml": "2026-12-25",
+    "https://fjnews.fjsen.com/2023-08/31/content_31399054.htm": "2026-12-26",
+    "https://www.sohu.com/a/1109790583_99975515": "2026-12-26",
+    "https://www.csdn.net/article/2025-06-05/148449342": "2026-12-26",
+    "https://news.dayoo.com/gzrbrmt/202604/29/170629_54954026.htm": "2026-12-26",
+    "https://ori.hangzhou.com.cn/ornews/content/2026-07/20/content_9259737.htm": "2026-12-26",
+    "https://news.qq.com/rain/a/20261127A0CR4W00": "2026-12-26",
+    "https://www.sohu.com/a/1119792119_237556": "2026-12-26",
+    "https://www.msn.cn/zh-cn/money/%E6%8A%80%E6%9C%AF/%E5%B7%A5%E4%BD%9C%E9%9A%BE%E6%89%BE-%E5%A4%A7%E5%AD%A6%E7%94%9F%E6%B6%8C%E8%BF%9B%E6%96%B0%E7%9A%84-%E6%B7%98%E9%87%91%E5%9C%BA/ar-AA2iZRrj": "2026-12-26",
+    "https://news.qq.com/rain/a/20261027A0BR4L00": "2026-12-26",
+    "https://f.sdnews.com.cn/syxx/202611/t20261105_4762330.htm": "2026-12-26",
+    "https://finance.eastmoney.com/a/202605243747445020.html": "2026-12-26"
   }
 }
