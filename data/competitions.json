@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T15:24:53+08:00",
-  "last_digest_date": "2026-12-28",
+  "updated_at": "2026-12-29T15:40:36+08:00",
+  "last_digest_date": "2026-12-29",
   "competitions": [
     {
       "id": "comp-6faf18c3e979",
@@ -37,11 +37,12 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-28",
+      "last_checked_at": "2026-12-29",
       "notified_new": true,
       "reminded_days": [
         7,
-        3
+        3,
+        1
       ],
       "status": "open"
     },
@@ -80,7 +81,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-28",
+      "last_checked_at": "2026-12-29",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -120,7 +121,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-28",
+      "last_checked_at": "2026-12-29",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -160,7 +161,47 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-28",
+      "last_checked_at": "2026-12-29",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-cc7c34ad2f29",
+      "name": "魔搭勋章权益兑换开启！",
+      "organizer": "魔搭社区",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "大模型 / 开源 AI"
+      ],
+      "official_url": "https://modelscope.cn/active/medal-rewards",
+      "source_urls": [
+        "https://modelscope.cn/active/medal-rewards"
+      ],
+      "sources": [
+        "modelscope"
+      ],
+      "summary": "记录你在魔搭社区的每一次成长与贡献， 解锁专属荣誉、实物好礼与工位权益。",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "未注明",
+      "extra_perks": [],
+      "registration_deadline": "2027-01-28",
+      "submission_deadline": "2027-01-28",
+      "schedule_summary": "报名：2026-12-27 ~ 2027-01-28",
+      "location": "线上领取",
+      "participation_mode": "魔搭社区官网报名（个人或团队报名）",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 71.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 15.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 8.0
+      },
+      "first_seen_at": "2026-12-29",
+      "last_checked_at": "2026-12-29",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -200,7 +241,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-28",
+      "last_checked_at": "2026-12-29",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -240,7 +281,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-28",
+      "last_checked_at": "2026-12-29",
       "notified_new": true,
       "reminded_days": [
         7,
@@ -283,7 +324,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-28",
+      "last_checked_at": "2026-12-29",
       "notified_new": true,
       "reminded_days": [
         7,
@@ -332,6 +373,46 @@
         1
       ],
       "status": "closed"
+    },
+    {
+      "id": "comp-d485cde21006",
+      "name": "中国电信北京公司护航首都AI大赛 两道企业真题吸引近千名学生作答",
+      "organizer": "未注明",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "大模型 / Agent"
+      ],
+      "official_url": "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfsnqk6143820.shtml",
+      "source_urls": [
+        "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfsnqk6143820.shtml"
+      ],
+      "sources": [
+        "web_search:bing_rss"
+      ],
+      "summary": "﻿12月26日，第二届北京市大学生“人工智能+”创新大赛总决赛在北京工业大学举行。本届大赛由北京市教育委员会主办、北京工业大学承办、中国电信北京公司协办，主题为“智领新质 共创未来”。作为连续两届协办单位，中国电信北京公司深度参与赛题设计、赛事组织、技术保障与会务服务全流程，把企业真实业务场景和智算资源一并搬进了赛场。",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "未注明",
+      "extra_perks": [],
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "schedule_summary": "请查看官方公告时间线",
+      "location": "初赛线上；决赛北京（以官网为准）",
+      "participation_mode": "点击官方链接查看报名与提交要求",
+      "eligibility": "高校在校生可参加（详情见官网）",
+      "student_friendly": true,
+      "priority_score": 71.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 15.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 8.0
+      },
+      "first_seen_at": "2026-12-29",
+      "last_checked_at": "2026-12-29",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
     },
     {
       "id": "comp-ce7c146e781d",
@@ -410,7 +491,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-28",
+      "last_checked_at": "2026-12-29",
       "notified_new": true,
       "reminded_days": [
         7
@@ -452,7 +533,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-28",
+      "last_checked_at": "2026-12-29",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -492,7 +573,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-28",
+      "last_checked_at": "2026-12-29",
       "notified_new": true,
       "reminded_days": [
         7,
@@ -535,7 +616,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-28",
+      "last_checked_at": "2026-12-29",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -575,7 +656,7 @@
         "focus_domain": 0.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-28",
+      "last_checked_at": "2026-12-29",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -615,7 +696,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-28",
+      "last_checked_at": "2026-12-29",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -655,7 +736,7 @@
         "focus_domain": 0.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-28",
+      "last_checked_at": "2026-12-29",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -695,11 +776,12 @@
         "focus_domain": 0.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-28",
+      "last_checked_at": "2026-12-29",
       "notified_new": true,
       "reminded_days": [
         7,
-        3
+        3,
+        1
       ],
       "status": "open"
     },
@@ -738,7 +820,7 @@
         "focus_domain": 0.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-28",
+      "last_checked_at": "2026-12-29",
       "notified_new": true,
       "reminded_days": [
         7,
@@ -825,7 +907,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-28",
+      "last_checked_at": "2026-12-29",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -865,7 +947,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-28",
+      "last_checked_at": "2026-12-29",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -913,6 +995,46 @@
       "status": "closed"
     },
     {
+      "id": "comp-1da60264c37b",
+      "name": "第二届CCF算法能力大赛区域赛启幕：594所高校学子同台竞技",
+      "organizer": "CCF 中国计算机学会",
+      "organizer_tier": "cn_ai_or_ccf",
+      "domains": [
+        "计算机 / AI 竞赛"
+      ],
+      "official_url": "https://news.qq.com/rain/a/20251210A05DCO00",
+      "source_urls": [
+        "https://news.qq.com/rain/a/20251210A05DCO00"
+      ],
+      "sources": [
+        "web_search:bing_rss"
+      ],
+      "summary": "【宁波，2025年12月6日】 今日，由中国计算机学会（CCF）主办的第二届CCF算法能力大赛（CACC）区域赛在全国29个省份、83个赛点同步开赛。来自全国594所高校的选手齐聚一堂，在真实业务场景的算法挑战中展开激烈角逐，赛事规模创历史新高。这场面向高校学子的 ...",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "未注明",
+      "extra_perks": [],
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "schedule_summary": "请查看官方公告时间线",
+      "location": "线上为主（详情见官网）",
+      "participation_mode": "点击官方链接查看报名与提交要求",
+      "eligibility": "高校在校生可参加（详情见官网）",
+      "student_friendly": true,
+      "priority_score": 53.0,
+      "score_breakdown": {
+        "organizer": 30.0,
+        "prize": 15.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 0.0
+      },
+      "first_seen_at": "2026-12-29",
+      "last_checked_at": "2026-12-29",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
       "id": "comp-d3781f0b176a",
       "name": "2026年临沂市首届人工智能创新大赛",
       "organizer": "临沂市大数据局、临沂市发改委、临沂市科技局、临沂市工信局、临沂市商务局",
@@ -958,6 +1080,47 @@
       },
       "first_seen_at": "2026-12-23",
       "last_checked_at": "2026-12-25",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-28f05efad09c",
+      "name": "超级赛道火了！机器人公司扎堆办黑客松：一场48小时的“圈地运动”",
+      "organizer": "未注明",
+      "organizer_tier": "other",
+      "domains": [
+        "大模型 / Agent",
+        "自动驾驶 / 具身智能"
+      ],
+      "official_url": "https://finance.eastmoney.com/a/202612043947583375.html",
+      "source_urls": [
+        "https://finance.eastmoney.com/a/202612043947583375.html"
+      ],
+      "sources": [
+        "web_search:bing_rss"
+      ],
+      "summary": "这两位大学生组成了“巡天御风队”，在日前由自变量 机器人 举办的全球具身智能黑客松大赛中，与其余29支团队同场竞技。他们通过拆细步骤、明确操作对象，逐步解决指令中的歧义，从一无所知到实战入门，成为这场比赛最年轻也最励志的队伍。",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "未注明",
+      "extra_perks": [],
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "schedule_summary": "请查看官方公告时间线",
+      "location": "线上为主（详情见官网）",
+      "participation_mode": "点击官方链接查看报名与提交要求",
+      "eligibility": "高校在校生可参加（详情见官网）",
+      "student_friendly": true,
+      "priority_score": 32.0,
+      "score_breakdown": {
+        "organizer": 12.0,
+        "prize": 4.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 8.0
+      },
+      "first_seen_at": "2026-12-29",
+      "last_checked_at": "2026-12-29",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -1090,6 +1253,46 @@
       },
       "first_seen_at": "2026-12-23",
       "last_checked_at": "2026-12-23",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-0abe1d96284f",
+      "name": "当企业把一线需求变成11道人工智能真题，首都大学生如何作答？",
+      "organizer": "未注明",
+      "organizer_tier": "other",
+      "domains": [
+        "计算机 / AI 竞赛"
+      ],
+      "official_url": "https://www.msn.cn/zh-cn/news/other/%E5%BD%93%E4%BC%81%E4%B8%9A%E6%8A%8A%E4%B8%80%E7%BA%BF%E9%9C%80%E6%B1%82%E5%8F%98%E6%88%9011%E9%81%93%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%9C%9F%E9%A2%98-%E9%A6%96%E9%83%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%A6%82%E4%BD%95%E4%BD%9C%E7%AD%94/ar-AA2krHqU",
+      "source_urls": [
+        "https://www.msn.cn/zh-cn/news/other/%E5%BD%93%E4%BC%81%E4%B8%9A%E6%8A%8A%E4%B8%80%E7%BA%BF%E9%9C%80%E6%B1%82%E5%8F%98%E6%88%9011%E9%81%93%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%9C%9F%E9%A2%98-%E9%A6%96%E9%83%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%A6%82%E4%BD%95%E4%BD%9C%E7%AD%94/ar-AA2krHqU"
+      ],
+      "sources": [
+        "web_search:bing_rss"
+      ],
+      "summary": "与传统以技术展示和方案竞赛为主的赛事不同，本届大赛邀请14家企事业单位深度参与，采用“10+X”企业赛题设置模式，共设置11道赛题，将产业一线的真实需求转化为大学生的创新任务。",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "未注明",
+      "extra_perks": [],
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "schedule_summary": "请查看官方公告时间线",
+      "location": "线上为主（详情见官网）",
+      "participation_mode": "点击官方链接查看报名与提交要求",
+      "eligibility": "高校在校生可参加（详情见官网）",
+      "student_friendly": true,
+      "priority_score": 24.0,
+      "score_breakdown": {
+        "organizer": 12.0,
+        "prize": 4.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 0.0
+      },
+      "first_seen_at": "2026-12-29",
+      "last_checked_at": "2026-12-29",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -1237,6 +1440,11 @@
     "https://news.pedaily.cn/202611/572200.shtml": "2026-12-28",
     "https://www.csdn.net/article/2025-04-28/147595225": "2026-12-28",
     "https://news.sina.com.cn/sx/2025-04-21/detail-inetxncu5053923.shtml": "2026-12-28",
-    "https://www.xinhuanet.com/info/20261013/c83f17747b214bf6a49f458ff6318833/c.html": "2026-12-28"
+    "https://www.xinhuanet.com/info/20261013/c83f17747b214bf6a49f458ff6318833/c.html": "2026-12-28",
+    "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfsnqk6143820.shtml": "2026-12-29",
+    "https://www.msn.cn/zh-cn/news/other/%E5%BD%93%E4%BC%81%E4%B8%9A%E6%8A%8A%E4%B8%80%E7%BA%BF%E9%9C%80%E6%B1%82%E5%8F%98%E6%88%9011%E9%81%93%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%9C%9F%E9%A2%98-%E9%A6%96%E9%83%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%A6%82%E4%BD%95%E4%BD%9C%E7%AD%94/ar-AA2krHqU": "2026-12-29",
+    "https://finance.eastmoney.com/a/202612043947583375.html": "2026-12-29",
+    "https://news.qq.com/rain/a/20251210A05DCO00": "2026-12-29",
+    "https://cn.chinadaily.com.cn/a/202611/05/WS6aec3b66e4b0e14252fc9674.html": "2026-12-29"
   }
 }
