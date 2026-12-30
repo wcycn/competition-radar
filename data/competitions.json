@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T15:40:36+08:00",
-  "last_digest_date": "2026-12-29",
+  "updated_at": "2026-12-30T16:03:42+08:00",
+  "last_digest_date": "2026-12-30",
   "competitions": [
     {
       "id": "comp-6faf18c3e979",
@@ -37,7 +37,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "notified_new": true,
       "reminded_days": [
         7,
@@ -81,7 +81,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -121,7 +121,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -161,7 +161,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -201,7 +201,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-29",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -241,7 +241,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -281,11 +281,12 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "notified_new": true,
       "reminded_days": [
         7,
-        3
+        3,
+        1
       ],
       "status": "open"
     },
@@ -324,11 +325,12 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "notified_new": true,
       "reminded_days": [
         7,
-        3
+        3,
+        1
       ],
       "status": "open"
     },
@@ -491,10 +493,55 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "notified_new": true,
       "reminded_days": [
         7
+      ],
+      "status": "open"
+    },
+    {
+      "id": "comp-eca01535ed2b",
+      "name": "2027 ROS冬季学校（湖南大学站）招生公告：1月17日至20日，诚邀您共赴长沙",
+      "organizer": "智谷未来",
+      "organizer_tier": "cn_big_tech",
+      "domains": [
+        "应用开发赛",
+        "大模型 / 开源 AI"
+      ],
+      "official_url": "https://modelscope.cn/competitions/468",
+      "source_urls": [
+        "https://modelscope.cn/competitions/468"
+      ],
+      "sources": [
+        "modelscope"
+      ],
+      "summary": "2027 ROS冬季学校（湖南大学站）招生公告：1月17日至20日，诚邀您共赴长沙",
+      "prize_pool_cny": null,
+      "top_prize_cny": null,
+      "prize_text": "0",
+      "extra_perks": [],
+      "registration_deadline": "2026-12-31",
+      "submission_deadline": "2026-12-31",
+      "schedule_summary": "报名：2026-12-22 ~ 2026-12-31",
+      "location": "线上",
+      "participation_mode": "魔搭社区官网报名（个人或团队报名）",
+      "eligibility": "不限（在校生可参加）",
+      "student_friendly": true,
+      "priority_score": 71.0,
+      "score_breakdown": {
+        "organizer": 40.0,
+        "prize": 15.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 8.0
+      },
+      "first_seen_at": "2026-12-23",
+      "last_checked_at": "2026-12-30",
+      "notified_new": true,
+      "reminded_days": [
+        7,
+        3,
+        1
       ],
       "status": "open"
     },
@@ -533,7 +580,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -573,11 +620,12 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "notified_new": true,
       "reminded_days": [
         7,
-        3
+        3,
+        1
       ],
       "status": "open"
     },
@@ -616,7 +664,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -656,7 +704,7 @@
         "focus_domain": 0.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -696,7 +744,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -736,7 +784,7 @@
         "focus_domain": 0.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -776,55 +824,12 @@
         "focus_domain": 0.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "notified_new": true,
       "reminded_days": [
         7,
         3,
         1
-      ],
-      "status": "open"
-    },
-    {
-      "id": "comp-eca01535ed2b",
-      "name": "2027 ROS冬季学校（湖南大学站）招生公告：1月17日至20日，诚邀您共赴长沙",
-      "organizer": "智谷未来",
-      "organizer_tier": "cn_big_tech",
-      "domains": [
-        "应用开发赛"
-      ],
-      "official_url": "https://modelscope.cn/competitions/468",
-      "source_urls": [
-        "https://modelscope.cn/competitions/468"
-      ],
-      "sources": [
-        "modelscope"
-      ],
-      "summary": "2027 ROS冬季学校（湖南大学站）招生公告：1月17日至20日，诚邀您共赴长沙",
-      "prize_pool_cny": null,
-      "top_prize_cny": null,
-      "prize_text": "0",
-      "extra_perks": [],
-      "registration_deadline": "2026-12-31",
-      "submission_deadline": "2026-12-31",
-      "schedule_summary": "报名：2026-12-22 ~ 2026-12-31",
-      "location": "线上",
-      "participation_mode": "魔搭社区官网报名（个人或团队报名）",
-      "eligibility": "不限（在校生可参加）",
-      "student_friendly": true,
-      "priority_score": 63.0,
-      "score_breakdown": {
-        "organizer": 40.0,
-        "prize": 15.0,
-        "student_and_perks": 8.0,
-        "focus_domain": 0.0
-      },
-      "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-29",
-      "notified_new": true,
-      "reminded_days": [
-        7,
-        3
       ],
       "status": "open"
     },
@@ -907,7 +912,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -947,7 +952,49 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-0871a8dba862",
+      "name": "哔哩哔哩AI创作大赛",
+      "organizer": "哔哩哔哩（B站）",
+      "organizer_tier": "other",
+      "domains": [
+        "人工智能",
+        "AI创作"
+      ],
+      "official_url": "https://36kr.com/newsflashes/3626185428092163",
+      "source_urls": [
+        "https://36kr.com/newsflashes/3626185428092163",
+        "https://36kr.com/p/3626249137652741?f=rss"
+      ],
+      "sources": [
+        "web_search:bing_rss"
+      ],
+      "summary": "B站面向全球创作者的首场AI主题创作赛事，设开放赛道与三体改编赛道。",
+      "prize_pool_cny": 3000000,
+      "top_prize_cny": null,
+      "prize_text": "共设置77个获奖席位，总奖金池超过300万元",
+      "extra_perks": [],
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "schedule_summary": "1月5日开启征稿，具体截止时间未注明",
+      "location": "线上",
+      "participation_mode": "面向全球创作者报名参赛，分开放赛道与三体改编赛道",
+      "eligibility": "全球创作者",
+      "student_friendly": true,
+      "priority_score": 56.0,
+      "score_breakdown": {
+        "organizer": 12.0,
+        "prize": 40.0,
+        "student_and_perks": 4.0,
+        "focus_domain": 0.0
+      },
+      "first_seen_at": "2026-12-30",
+      "last_checked_at": "2026-12-30",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -1080,6 +1127,53 @@
       },
       "first_seen_at": "2026-12-23",
       "last_checked_at": "2026-12-25",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-8396e3fd4b73",
+      "name": "人工智能+文旅创客大赛",
+      "organizer": "浙数文化科技集团股份有限公司、浙江省文化广电和旅游大数据中心、浙江金柯桥文化旅游集团有限公司（指导单位：浙江省文化广电和旅游厅、浙江日报报业集团）",
+      "organizer_tier": "other",
+      "domains": [
+        "人工智能",
+        "文旅科技",
+        "创新创业"
+      ],
+      "official_url": "https://news.qq.com/rain/a/20261230A0AEF900",
+      "source_urls": [
+        "https://news.qq.com/rain/a/20261230A0AEF900"
+      ],
+      "sources": [
+        "web_search:bing_rss"
+      ],
+      "summary": "面向全国征集AI文旅创新项目，设六大赛道，持续至2027年4月，金奖5万元。",
+      "prize_pool_cny": 80000,
+      "top_prize_cny": 50000,
+      "prize_text": "金奖5万元、银奖2万元、铜奖1万元，另设单项奖若干名、优胜奖10名，并提供房租补贴、投资推荐和扶持奖励",
+      "extra_perks": [
+        "房租补贴（最高50%）",
+        "工位补贴（最高100%）",
+        "产业基金/天使投资引导基金推荐",
+        "赛后培育与投资对接"
+      ],
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "schedule_summary": "2026年12月29日启动，大赛持续至2027年4月；线上征集、答辩初审、线下集中决赛及赛后培育，计划遴选15个项目进入决赛",
+      "location": "线上征集，线下集中决赛（杭州）",
+      "participation_mode": "线上征集报名，提交AI文旅创新项目，经答辩初审后进入线下决赛",
+      "eligibility": "面向全国中小型AI文旅科技企业、AI+OPC创客团队等",
+      "student_friendly": true,
+      "priority_score": 42.0,
+      "score_breakdown": {
+        "organizer": 12.0,
+        "prize": 22.0,
+        "student_and_perks": 8.0,
+        "focus_domain": 0.0
+      },
+      "first_seen_at": "2026-12-30",
+      "last_checked_at": "2026-12-30",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -1445,6 +1539,10 @@
     "https://www.msn.cn/zh-cn/news/other/%E5%BD%93%E4%BC%81%E4%B8%9A%E6%8A%8A%E4%B8%80%E7%BA%BF%E9%9C%80%E6%B1%82%E5%8F%98%E6%88%9011%E9%81%93%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E7%9C%9F%E9%A2%98-%E9%A6%96%E9%83%BD%E5%A4%A7%E5%AD%A6%E7%94%9F%E5%A6%82%E4%BD%95%E4%BD%9C%E7%AD%94/ar-AA2krHqU": "2026-12-29",
     "https://finance.eastmoney.com/a/202612043947583375.html": "2026-12-29",
     "https://news.qq.com/rain/a/20251210A05DCO00": "2026-12-29",
-    "https://cn.chinadaily.com.cn/a/202611/05/WS6aec3b66e4b0e14252fc9674.html": "2026-12-29"
+    "https://cn.chinadaily.com.cn/a/202611/05/WS6aec3b66e4b0e14252fc9674.html": "2026-12-29",
+    "https://finance.sina.com.cn/jjxw/2025-05-26/doc-inexwafh1252925.shtml": "2026-12-30",
+    "https://36kr.com/p/3626249137652741?f=rss": "2026-12-30",
+    "https://news.qq.com/rain/a/20261230A0AEF900": "2026-12-30",
+    "https://www.sohu.com/a/1121740417_122645693": "2026-12-30"
   }
 }
