@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T16:03:42+08:00",
-  "last_digest_date": "2026-12-30",
+  "updated_at": "2026-12-31T15:22:33+08:00",
+  "last_digest_date": "2026-12-31",
   "competitions": [
     {
       "id": "comp-6faf18c3e979",
@@ -44,7 +44,7 @@
         3,
         1
       ],
-      "status": "open"
+      "status": "closed"
     },
     {
       "id": "comp-0590a9ed92bd",
@@ -81,7 +81,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -121,7 +121,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -161,7 +161,56 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-c9d9f3463115",
+      "name": "GOAI世界人工智能开源大赛",
+      "organizer": "杭州市开源人工智能基金会（名誉理事长王坚）",
+      "organizer_tier": "other",
+      "domains": [
+        "人工智能",
+        "开源",
+        "智能体",
+        "具身智能"
+      ],
+      "official_url": "https://goaihz.com",
+      "source_urls": [
+        "https://goaihz.com",
+        "https://hznews.hangzhou.com.cn/jingji/content/2026-07/22/content_9261144.htm"
+      ],
+      "sources": [
+        "web_search:bing_rss"
+      ],
+      "summary": "面向全球AI开发者的开源大赛，设四大赛道，总奖池500万元，9月杭州决赛。",
+      "prize_pool_cny": 5000000,
+      "top_prize_cny": 1000000,
+      "prize_text": "总奖池500万元现金，GOAI全场大奖最高奖励100万元；优秀项目可获Token与云服务资源、专家资源、开源项目托管与治理支持、真实场景验证机会、创业加速支持、资本对接机会等",
+      "extra_perks": [
+        "Token与云服务资源",
+        "专家资源",
+        "开源项目托管与治理支持",
+        "真实场景验证机会"
+      ],
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "schedule_summary": "2026年7月21日启动并开放报名及作品征集；9月22日四大赛道决赛队伍在杭州路演、Demo展示与专家答辩；9月23日举办GOAI DAY，含冠军项目Showtime、全场大奖评选及颁奖典礼",
+      "location": "初赛线上，决赛杭州",
+      "participation_mode": "登录官方网站goaihz.com报名参赛，团队形式（具体人数未注明）",
+      "eligibility": "面向全球开发者、高校科研团队、企业AI团队及开源社区开放报名",
+      "student_friendly": true,
+      "priority_score": 72.0,
+      "score_breakdown": {
+        "organizer": 12.0,
+        "prize": 40.0,
+        "student_and_perks": 12.0,
+        "focus_domain": 8.0
+      },
+      "first_seen_at": "2026-12-31",
+      "last_checked_at": "2026-12-31",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -201,7 +250,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-29",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -241,7 +290,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -493,7 +542,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "notified_new": true,
       "reminded_days": [
         7
@@ -536,7 +585,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "notified_new": true,
       "reminded_days": [
         7,
@@ -580,7 +629,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -620,7 +669,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "notified_new": true,
       "reminded_days": [
         7,
@@ -664,7 +713,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -704,7 +753,7 @@
         "focus_domain": 0.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -744,7 +793,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -784,7 +833,7 @@
         "focus_domain": 0.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -831,7 +880,7 @@
         3,
         1
       ],
-      "status": "open"
+      "status": "closed"
     },
     {
       "id": "comp-399f8138df90",
@@ -912,7 +961,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -952,7 +1001,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -1543,6 +1592,13 @@
     "https://finance.sina.com.cn/jjxw/2025-05-26/doc-inexwafh1252925.shtml": "2026-12-30",
     "https://36kr.com/p/3626249137652741?f=rss": "2026-12-30",
     "https://news.qq.com/rain/a/20261230A0AEF900": "2026-12-30",
-    "https://www.sohu.com/a/1121740417_122645693": "2026-12-30"
+    "https://www.sohu.com/a/1121740417_122645693": "2026-12-30",
+    "https://news.qq.com/rain/a/20200823A05X5Y00": "2026-12-31",
+    "https://www.36kr.com/p/3037705474371843": "2026-12-31",
+    "https://news.sina.cn/sx/2026-09-23/detail-inisvcqf1231629.d.html?vt=4": "2026-12-31",
+    "https://hznews.hangzhou.com.cn/jingji/content/2026-07/22/content_9261144.htm": "2026-12-31",
+    "https://www.sohu.com/a/1122323510_123077882": "2026-12-31",
+    "https://www.sohu.com/a/1120546125_163278": "2026-12-31",
+    "https://news.qq.com/rain/a/20261201A0EEIQ00": "2026-12-31"
   }
 }
