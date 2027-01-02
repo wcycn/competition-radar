@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T16:34:46+08:00",
-  "last_digest_date": "2027-01-01",
+  "updated_at": "2027-01-02T15:08:55+08:00",
+  "last_digest_date": "2027-01-02",
   "competitions": [
     {
       "id": "comp-6faf18c3e979",
@@ -81,7 +81,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -121,7 +121,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -161,7 +161,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -250,7 +250,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-29",
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -290,7 +290,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -542,7 +542,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "notified_new": true,
       "reminded_days": [
         7,
@@ -630,7 +630,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -714,7 +714,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -754,7 +754,7 @@
         "focus_domain": 0.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -794,7 +794,49 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
+      "notified_new": true,
+      "reminded_days": [],
+      "status": "open"
+    },
+    {
+      "id": "comp-1dd438b5d248",
+      "name": "中国—东盟林业人工智能创新应用大赛",
+      "organizer": "中国—东盟林业人工智能创新应用大赛组委会",
+      "organizer_tier": "other",
+      "domains": [
+        "人工智能",
+        "林业数字化",
+        "计算机视觉"
+      ],
+      "official_url": "https://gx.people.com.cn/n2/2026/0724/c179409-41649339.html",
+      "source_urls": [
+        "https://gx.people.com.cn/n2/2026/0724/c179409-41649339.html"
+      ],
+      "sources": [
+        "web_search:bing_rss"
+      ],
+      "summary": "面向国内外科研团队、科技企业征集林业AI攻关方案，设六大技术题目，最高500万攻关奖金。",
+      "prize_pool_cny": 10000000,
+      "top_prize_cny": 5000000,
+      "prize_text": "千万元攻关奖金，最高500万攻关奖金",
+      "extra_perks": [],
+      "registration_deadline": null,
+      "submission_deadline": null,
+      "schedule_summary": "2026年7月23日发布揭榜挂帅榜单，其余时间节点未注明",
+      "location": "未注明",
+      "participation_mode": "面向国内外科研团队、科技企业等征集攻坚方案，具体报名方式未注明",
+      "eligibility": "国内外科研团队、科技企业等",
+      "student_friendly": true,
+      "priority_score": 64.0,
+      "score_breakdown": {
+        "organizer": 12.0,
+        "prize": 40.0,
+        "student_and_perks": 4.0,
+        "focus_domain": 8.0
+      },
+      "first_seen_at": "2027-01-02",
+      "last_checked_at": "2027-01-02",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -834,7 +876,7 @@
         "focus_domain": 0.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -962,7 +1004,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -1002,7 +1044,7 @@
         "focus_domain": 8.0
       },
       "first_seen_at": "2026-12-23",
-      "last_checked_at": "2027-01-01",
+      "last_checked_at": "2027-01-02",
       "notified_new": true,
       "reminded_days": [],
       "status": "open"
@@ -1604,6 +1646,8 @@
     "https://finance.sina.com.cn/roll/2026-12-29/doc-inkfuvvh5628665.shtml": "2027-01-01",
     "https://www.sohu.com/a/1120660769_121885030": "2027-01-01",
     "https://finance.ifeng.com/c/8ynFf9vcDAC": "2027-01-01",
-    "https://news.zol.com.cn/1110/11108970.html": "2027-01-01"
+    "https://news.zol.com.cn/1110/11108970.html": "2027-01-01",
+    "https://finance.eastmoney.com/a/202612123954243639.html": "2027-01-02",
+    "https://gx.people.com.cn/n2/2026/0724/c179409-41649339.html": "2027-01-02"
   }
 }
